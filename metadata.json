@@ -1,0 +1,6 @@
+{
+  "name": "Lord Shiv Collection",
+  "description": "Trendy men, women, and kids fashion at wholesale and retail rates with daily YouTube Live sales, free all-India delivery, COD, and instant WhatsApp ordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

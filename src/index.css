@@ -1,0 +1,156 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #111827;
+  --color-on-primary: #ffffff;
+  --color-primary-hover: #1f2937;
+  --color-brand-amber: #d97706;
+  --color-brand-amber-dark: #b45309;
+  --color-on-brand-amber-dark: #ffffff;
+  --color-brand-amber-soft: #fef3c7;
+  --color-on-brand-amber-soft: #4d2600;
+  --color-live-red: #dc2626;
+  --color-on-live-red: #ffffff;
+  --color-live-red-soft: #fef2f2;
+  --color-on-live-red-soft: #93000b;
+  --color-whatsapp-green: #25d366;
+  --color-on-whatsapp-green: #002109;
+  --color-whatsapp-green-deep: #006d2f;
+  --color-on-whatsapp-green-deep: #ffffff;
+  --color-whatsapp-green-soft: #c5ffc9;
+  --color-on-whatsapp-green-soft: #002109;
+  --color-surface: #f8fafc;
+  --color-on-surface: #0f172a;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f1f5f9;
+  --color-surface-container: #e2e8f0;
+  --color-on-surface-variant: #475569;
+  --color-outline: #64748b;
+  --color-outline-variant: #e2e8f0;
+
+  --font-display: "Outfit", sans-serif;
+  --font-headline: "Outfit", sans-serif;
+  --font-title: "Outfit", sans-serif;
+  --font-body: "Plus Jakarta Sans", sans-serif;
+  --font-label: "Plus Jakarta Sans", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-body);
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-headline);
+  }
+
+  button, a {
+    cursor: pointer;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes wa-pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.45;
+  }
+  50% {
+    transform: scale(1.18);
+    opacity: 0;
+  }
+}
+.wa-pulse-ring {
+  animation: wa-pulse 2.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    transform: translateX(-120%) skewX(-20deg);
+  }
+  100% {
+    transform: translateX(260%) skewX(-20deg);
+  }
+}
+.live-shimmer {
+  animation: shimmer 3.6s ease-in-out infinite;
+}
+
+@keyframes hero-float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+.hero-float {
+  animation: hero-float 4.2s ease-in-out infinite;
+}
+
+@keyframes hero-glow-drift {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.55;
+  }
+  50% {
+    transform: scale(1.08);
+    opacity: 0.85;
+  }
+}
+.hero-glow {
+  animation: hero-glow-drift 6s ease-in-out infinite;
+}
+
+@keyframes hero-fade-up {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.hero-enter {
+  animation: hero-fade-up 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.hero-enter-delay {
+  animation: hero-fade-up 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.12s both;
+}
+
+@keyframes live-beacon {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.85;
+  }
+  50% {
+    transform: scale(1.75);
+    opacity: 0;
+  }
+}
+.live-beacon-ring {
+  animation: live-beacon 1.8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wa-pulse-ring,
+  .live-shimmer,
+  .hero-float,
+  .hero-glow,
+  .hero-enter,
+  .hero-enter-delay,
+  .live-beacon-ring {
+    animation: none;
+  }
+}

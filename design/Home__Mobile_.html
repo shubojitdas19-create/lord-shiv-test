@@ -1,0 +1,1420 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lord Shiv Collection — Home (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="99c8204e74b0737e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#111827',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#1F2937',
+        'brand-amber': '#D97706',
+        'brand-amber-dark': '#B45309',
+        'on-brand-amber-dark': '#FFFFFF',
+        'brand-amber-soft': '#FEF3C7',
+        'on-brand-amber-soft': '#4D2600',
+        'live-red': '#DC2626',
+        'on-live-red': '#FFFFFF',
+        'live-red-soft': '#FEF2F2',
+        'on-live-red-soft': '#93000B',
+        'whatsapp-green': '#25D366',
+        'on-whatsapp-green': '#002109',
+        'whatsapp-green-deep': '#006D2F',
+        'on-whatsapp-green-deep': '#FFFFFF',
+        'whatsapp-green-soft': '#C5FFC9',
+        'on-whatsapp-green-soft': '#002109',
+        'surface': '#F8FAFC',
+        'on-surface': '#0F172A',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F1F5F9',
+        'surface-container': '#E2E8F0',
+        'on-surface-variant': '#475569',
+        'outline': '#64748B',
+        'outline-variant': '#E2E8F0',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '40px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Outfit"', 'sans-serif'],
+        'headline': ['"Outfit"', 'sans-serif'],
+        'title': ['"Outfit"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'drawer-enter': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'drawer-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'drawer-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    @keyframes wa-pulse {
+      0%, 100% { transform: scale(1); opacity: 0.45; }
+      50% { transform: scale(1.18); opacity: 0; }
+    }
+    .wa-pulse-ring {
+      animation: wa-pulse 2.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    @keyframes shimmer {
+      0% { transform: translateX(-120%) skewX(-20deg); }
+      100% { transform: translateX(220%) skewX(-20deg); }
+    }
+    .live-shimmer {
+      animation: shimmer 3.6s ease-in-out infinite;
+    }
+    @keyframes hero-float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-5px); }
+    }
+    .hero-float {
+      animation: hero-float 4.2s ease-in-out infinite;
+    }
+    @keyframes hero-glow-drift {
+      0%, 100% { transform: scale(1); opacity: 0.55; }
+      50% { transform: scale(1.08); opacity: 0.85; }
+    }
+    .hero-glow {
+      animation: hero-glow-drift 6s ease-in-out infinite;
+    }
+    @keyframes hero-fade-up {
+      0% { opacity: 0; transform: translateY(10px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .hero-enter {
+      animation: hero-fade-up 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    .hero-enter-delay {
+      animation: hero-fade-up 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.12s both;
+    }
+    @keyframes live-beacon {
+      0%, 100% { transform: scale(1); opacity: 0.85; }
+      50% { transform: scale(1.75); opacity: 0; }
+    }
+    .live-beacon-ring {
+      animation: live-beacon 1.8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-surface pb-20">
+
+    <!-- Top Announcement Strip -->
+    <div class="bg-primary text-on-primary px-gutter-md py-gutter-sm text-center">
+      <p class="font-label text-label-sm tracking-wide" data-design-text-token="label-sm">
+        FREE SHIPPING ALL INDIA • COD AVAILABLE • LIVE: 10:30 AM, 3 PM, 6 PM
+      </p>
+    </div>
+
+    <!-- Sticky Mobile Header (56px) -->
+    <header class="sticky top-0 z-30 bg-surface-container-lowest border-b border-outline-variant">
+      <div class="flex items-center justify-between min-h-[56px] px-gutter-md gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm min-w-0">
+          <!-- COMPONENT: button-icon -->
+          <button id="mobile-menu-open" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" class="inline-flex items-center justify-center w-[44px] h-[44px] rounded-full bg-surface-container-lowest text-on-surface hover:bg-surface-container-low transition-colors duration-state-change ease-state-change shrink-0">
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+
+          <a href="#home" class="flex items-center gap-gutter-sm min-w-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCgE50Woy4lAe6tNlLyW6BytUCnf2z5yeXqxo0BlL3_-RtRE9ZPxFsFkkGRCJIcobl0DcIu4sU4T27iievy8ye7AxCkqFDiCb4spGcyvnvay3xzJpwfcOCU1jBh9N3rKYvhIMqfAWwf7Rl4NtmT6RW7v6hlXRs1jlMmE5DPyb6a27hb9eb-sZTlYQOJE-8_PxFfJ7bFyZGdzC6kfQcnYEMXc5siqOA95ErFp8kLYA" alt="Lord Shiv Collection logo" class="w-9 h-9 rounded-full object-cover border border-outline-variant shrink-0" data-stitch-original-src="1747ebed9a3a6b37===../../images/logo.jpg">
+            <span class="font-headline text-title-lg text-on-surface leading-tight" data-design-text-token="title-lg">
+              Lord Shiv
+            </span>
+          </a>
+        </div>
+
+        <div class="flex items-center gap-gutter-xs shrink-0">
+          <!-- COMPONENT: button-icon -->
+          <button id="mobile-search-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle search bar" class="inline-flex items-center justify-center w-[44px] h-[44px] rounded-full bg-surface-container-lowest text-on-surface hover:bg-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined" aria-hidden="true">search</span>
+          </button>
+
+          <!-- Bag Button with Count Badge -->
+          <button id="mobile-header-bag" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open shopping bag, 2 items" class="relative inline-flex items-center justify-center w-[44px] h-[44px] rounded-full bg-surface-container-lowest text-on-surface hover:bg-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined" aria-hidden="true">shopping_bag</span>
+            <!-- COMPONENT: badge-numeric -->
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" class="absolute top-1 right-1 inline-flex items-center justify-center min-w-[20px] h-[20px] px-gutter-xs rounded-full bg-brand-amber-dark text-on-brand-amber-dark tabular-nums">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">2</span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Expandable Mobile Search Bar -->
+      <div id="mobile-search-panel" class="px-gutter-lg pb-gutter-md pt-gutter-xs border-t border-outline-variant bg-surface-container-lowest" hidden>
+        <!-- COMPONENT: searchbar-standard -->
+        <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="flex items-center w-full min-h-[44px] bg-surface-container-low border border-outline-variant rounded-full pl-gutter-lg pr-gutter-xs focus-within:border-primary focus-within:bg-surface-container-lowest transition-colors duration-state-change ease-state-change">
+          <input type="search" aria-label="Search fashion deals" placeholder="Search suits, hoodies, coat pant..." class="w-full bg-transparent border-0 p-0 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:ring-0">
+          <button type="submit" aria-label="Submit search" class="inline-flex items-center justify-center w-[36px] h-[36px] rounded-full bg-primary text-on-primary hover:bg-primary-hover transition-colors duration-state-change ease-state-change shrink-0">
+            <span class="material-symbols-outlined" aria-hidden="true">search</span>
+          </button>
+        </form>
+      </div>
+    </header>
+
+    <!-- Main Content: Step 3 (Hero + Categories) & Step 4 (Live Sale Banner) -->
+    <main id="home" class="flex-1 flex flex-col gap-gutter-xl pb-gutter-xl">
+
+      <!-- STEP 3: Bright Modern Editorial Hero Banner -->
+      <section class="relative overflow-hidden bg-gradient-to-b from-surface-container-lowest via-surface-container-lowest to-brand-amber-soft border-b border-outline-variant px-page-margin py-gutter-xl">
+        <!-- Decorative Background Graphics -->
+        <div aria-hidden="true" class="pointer-events-none absolute -top-12 -right-12 w-56 h-56 rounded-full bg-brand-amber/15 blur-3xl hero-glow"></div>
+        <div aria-hidden="true" class="pointer-events-none absolute bottom-12 -left-16 w-48 h-48 rounded-full bg-brand-amber-soft blur-2xl opacity-70"></div>
+        <svg aria-hidden="true" class="pointer-events-none absolute top-3 right-3 w-24 h-24 text-brand-amber/20" viewBox="0 0 100 100" fill="none">
+          <pattern id="hero-dots-mobile" x="0" y="0" width="16" height="16" patternUnits="userSpaceOnUse">
+            <circle cx="2.5" cy="2.5" r="1.5" fill="currentColor"></circle>
+          </pattern>
+          <rect width="100" height="100" fill="url(#hero-dots-mobile)"></rect>
+        </svg>
+
+        <div class="relative z-10 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-md hero-enter">
+            <!-- Eyebrow Badges: Deal + Live Beacon -->
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <!-- COMPONENT: badge-status -->
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-brand-amber-soft border border-brand-amber text-on-brand-amber-soft shadow-xs">
+                <span class="material-symbols-outlined text-brand-amber-dark text-[18px]" aria-hidden="true">bolt</span>
+                <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">STARTING AT ₹99</span>
+              </span>
+
+              <a href="#live-sale" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-live-red-soft border border-live-red/20 text-on-live-red-soft">
+                <span class="relative flex h-2 w-2 shrink-0" aria-hidden="true">
+                  <span class="live-beacon-ring absolute inline-flex h-full w-full rounded-full bg-live-red"></span>
+                  <span class="relative inline-flex rounded-full h-2 w-2 bg-live-red"></span>
+                </span>
+                <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">LIVE 10:30 AM</span>
+              </a>
+            </div>
+
+            <h1 class="font-display text-display-lg-mobile text-on-surface text-balance" data-design-text-token="display-lg-mobile">
+              Trendy Men, Women &amp; Kids Fashion — <span class="relative inline-block text-brand-amber-dark">Sabse Saste Deals!<svg aria-hidden="true" class="absolute -bottom-1 left-0 w-full h-2 text-brand-amber/40" viewBox="0 0 200 10" preserveAspectRatio="none"><path d="M2 7 Q 100 1, 198 7" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" fill="none"></path></svg></span>
+            </h1>
+
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Direct Delhi wholesale &amp; retail pricing on festive ethnic wear, menswear &amp; winter essentials.
+            </p>
+
+            <!-- Compact Trust Micro-Strip -->
+            <div class="flex flex-wrap items-center gap-x-gutter-md gap-y-gutter-xs pt-gutter-xs">
+              <span class="inline-flex items-center gap-1 font-label text-label-sm text-on-surface" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-brand-amber-dark text-[16px]" aria-hidden="true">verified</span>
+                10K+ Happy Buyers
+              </span>
+              <span class="inline-flex items-center gap-1 font-label text-label-sm text-on-surface" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-whatsapp-green-deep text-[16px]" aria-hidden="true">local_shipping</span>
+                Free Shipping
+              </span>
+              <span class="inline-flex items-center gap-1 font-label text-label-sm text-on-surface" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-primary text-[16px]" aria-hidden="true">payments</span>
+                COD Available
+              </span>
+            </div>
+          </div>
+
+          <!-- Dual Hero CTAs -->
+          <div class="grid grid-cols-2 gap-gutter-md hero-enter">
+            <!-- COMPONENT: button-primary -->
+            <a data-component-id="button-primary" data-component-type="button" data-component-variant="primary" href="#categories" class="group relative overflow-hidden inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-md py-gutter-md rounded-lg bg-primary text-on-primary hover:bg-primary-hover shadow-sm transition-all duration-state-change ease-state-change">
+              <span aria-hidden="true" class="live-shimmer pointer-events-none absolute inset-y-0 w-1/3 bg-gradient-to-r from-transparent via-white/20 to-transparent"></span>
+              <span class="relative font-label text-label-lg whitespace-nowrap" data-design-text-token="label-lg">Shop Collection</span>
+              <span class="relative material-symbols-outlined text-[20px] transition-transform duration-200 group-hover:translate-x-0.5" aria-hidden="true">arrow_forward</span>
+            </a>
+
+            <!-- COMPONENT: button-secondary -->
+            <a data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" href="#under-999" class="inline-flex items-center justify-center gap-gutter-xs min-h-[48px] px-gutter-md py-gutter-md rounded-lg bg-surface-container-lowest text-on-surface border border-outline-variant hover:border-brand-amber hover:bg-surface-container-low transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-brand-amber-dark text-[18px]" aria-hidden="true">local_offer</span>
+              <span class="font-label text-label-lg whitespace-nowrap" data-design-text-token="label-lg">Under ₹999</span>
+            </a>
+          </div>
+
+          <!-- Visual Showcase Card with Editorial Image, Floating Badges & Interactive Price Pills -->
+          <div class="relative hero-enter-delay">
+            <div class="group relative rounded-xl overflow-hidden border border-outline-variant bg-surface-container-lowest shadow-[0_14px_34px_rgba(15,23,42,0.10)]">
+              <div class="relative overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC2XMM5-Fd6zSCzP8KFXQvduqYKlZ9pSvLAzhm9Xa44WhduJWCcSvyMBhf_us-enAhedLxL87aCXdoe6W0kfA_EYJLYG-ONQWeq7QidcDAhu5lZkQNmlMH6m1tVpdo785C3H4N-ZL214EbMj6b57v21P1lRoknGrnU-TAmo8YpVll0gDGoZvloflGbqbf7vcv_20wTpBxF4iBQIjhBJgZ0zhfo7iaKTpGBRhn9_GgwfB7gk7N3KeE7avw" alt="Lord Shiv Collection men, women, and kids festive fashion showcase in Delhi boutique" class="w-full h-64 object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.03]" data-stitch-original-src="61ff28cb5da78abc===../../images/hero_editorial.jpg">
+                <div aria-hidden="true" class="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-primary/65 via-primary/20 to-transparent"></div>
+
+                <!-- Floating Rating Badge (Top Left) -->
+                <div class="hero-float absolute top-3 left-3 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-surface-container-lowest border border-outline-variant shadow-md">
+                  <span class="material-symbols-outlined text-brand-amber text-[16px]" aria-hidden="true">star</span>
+                  <span class="font-label text-label-sm text-on-surface tabular-nums" data-design-text-token="label-sm">4.9 Rated • Dwarka Sec-1</span>
+                </div>
+
+                <!-- Bottom Overlay Tag -->
+                <div class="absolute bottom-3 left-3 right-3 flex items-center justify-between gap-2">
+                  <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-surface-container-lowest text-on-surface border border-outline-variant shadow-sm">
+                    <span class="material-symbols-outlined text-brand-amber-dark text-[14px]" aria-hidden="true">auto_awesome</span>
+                    <span class="font-label text-label-sm" data-design-text-token="label-sm">Festive &amp; Daily Arrivals</span>
+                  </span>
+                  <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-brand-amber-dark text-on-brand-amber-dark shadow-sm font-label text-label-sm tabular-nums" data-design-text-token="label-sm">
+                    Save Up To 60%
+                  </span>
+                </div>
+              </div>
+
+              <!-- Interactive Price Pills -->
+              <div class="p-gutter-md bg-surface-container-lowest border-t border-outline-variant grid grid-cols-3 gap-gutter-sm">
+                <a href="#men" class="flex flex-col items-center justify-center py-gutter-xs px-gutter-sm rounded-lg bg-surface-container-low border border-transparent hover:border-outline-variant transition-all">
+                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">T-Shirts</span>
+                  <span class="font-headline text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">₹99</span>
+                </a>
+                <a href="#women" class="flex flex-col items-center justify-center py-gutter-xs px-gutter-sm rounded-lg bg-brand-amber-soft border border-brand-amber/40 hover:border-brand-amber transition-all">
+                  <span class="font-label text-label-sm text-on-brand-amber-soft" data-design-text-token="label-sm">Suits</span>
+                  <span class="font-headline text-title-md text-on-brand-amber-soft tabular-nums" data-design-text-token="title-md">₹499</span>
+                </a>
+                <a href="#men" class="flex flex-col items-center justify-center py-gutter-xs px-gutter-sm rounded-lg bg-surface-container-low border border-transparent hover:border-outline-variant transition-all">
+                  <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Coat Pant</span>
+                  <span class="font-headline text-title-md text-on-surface tabular-nums" data-design-text-token="title-md">₹1,499</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 3: Shop by Category (IMMEDIATELY AFTER HERO) -->
+      <section id="categories" class="px-page-margin flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-md">
+          <div>
+            <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">
+              Shop by Category
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              Tap a category to explore deals
+            </p>
+          </div>
+          <a href="#shop" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-brand-amber-dark shrink-0" data-design-text-token="label-lg">
+            <span>View All</span>
+            <span class="material-symbols-outlined" aria-hidden="true">chevron_right</span>
+          </a>
+        </div>
+
+        <!-- Horizontal Snap-Scroll Strip on Mobile -->
+        <div class="flex overflow-x-auto snap-x snap-mandatory gap-gutter-md pb-gutter-xs no-scrollbar">
+          <!-- Category 1: Women -->
+          <a href="#women" class="w-[152px] shrink-0 snap-start bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBL-xmQRn21fnylUYJTNCxOi0c4f33tezV5NtV9RgyFBFdNUf7W_5pwkFZt-mkCivDbhqQIIHOgTGq9SHl3DQp5W4hSElqNpiQc9U0FxQaRHe0ytwqCvhZ3JmhGUHksF4Mj3vPyjj1d_N6e2SIcO4t_mp4fOtWzgaL9l0WhOz8iIwygxGr2aEVbDC_9g_SKNmbgEw1-MZZwIwqBX9woc1IF4DLMowdhtkJKSOAKzoYlHOsWHA" alt="Women Suits, Kurtis and Sarees" class="w-full h-32 object-cover" data-stitch-original-src="27a70cf67141c92b===../../images/cat_women.jpg">
+            <div class="p-gutter-md flex flex-col gap-gutter-xs">
+              <span class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Women</span>
+              <span class="font-label text-label-md text-brand-amber-dark tabular-nums" data-design-text-token="label-md">From ₹349</span>
+            </div>
+          </a>
+
+          <!-- Category 2: Men -->
+          <a href="#men" class="w-[152px] shrink-0 snap-start bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2fUovMWrgASl03HCqK01NLE1VvzB9Cbc7E4E0JrAqO3th_EnTMS2-YZU-dkv9FMrL5LqVaQbfathxjDAcoKAOwpsJAnpC-APT0Pq8XzAe2Ah0mKPsvUeIIqrR3d2G9ilXg97kjRrgfvWVwNdbDQOUbnaSKEyEuYdMmMtMo2H91jNNb6QhI7mq6q17C630ynpU95_qr4et8vXLp7DTTDbDlM25A9YfSkQMknxiKsznoOk" alt="Men T-Shirts, Shirts and Coats" class="w-full h-32 object-cover" data-stitch-original-src="58135ea7086d368c===../../images/cat_men.jpg">
+            <div class="p-gutter-md flex flex-col gap-gutter-xs">
+              <span class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Men</span>
+              <span class="font-label text-label-md text-brand-amber-dark tabular-nums" data-design-text-token="label-md">From ₹99</span>
+            </div>
+          </a>
+
+          <!-- Category 3: Kids -->
+          <a href="#kids" class="w-[152px] shrink-0 snap-start bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB5p5Ucoyoug787K9qC8gsq3iHDNiDGhQ4VS_ZMXpEDjO8GJXg4kcHviKFDaxtTwaG0OK0UC11syErtFqR_4hbQ0yzEGGklvD7WEaCO_dtoaXSTUkckYzSMNvJVfrCB_eVrl5yAnDzOB-L9hiNEgJj79qNUcKpEu7ZDdhusDfw1JRcFZStNMJS4TOnRCaNXDGyVhUiC01JzTzXi2oPVumNEYEUoSNJ0q_rsCCiuSkwHLBUv" alt="Kids Party Gowns and Winter Sets" class="w-full h-32 object-cover" data-stitch-original-src="8a3b77c65c4343f1===../../images/cat_kids.jpg">
+            <div class="p-gutter-md flex flex-col gap-gutter-xs">
+              <span class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Kids</span>
+              <span class="font-label text-label-md text-brand-amber-dark tabular-nums" data-design-text-token="label-md">From ₹485</span>
+            </div>
+          </a>
+
+          <!-- Category 4: Winter Wear -->
+          <a href="#winter" class="w-[152px] shrink-0 snap-start bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCduNftzl07c0G5lE6VEVvApnGn5iwMDkzSgWiJkx0umxbo59WMThiTb8owdcNcZEFbC-ZuIe8CWldY_Hb29a0oXMaR-Nm5V0t1hdOyHVLiB3STyme52n-bz73-mmhh7NcEWmAWqmTetwwN4kSqcYsa1eIvdc9xduzv-FK_2dGzh9wufdm7ttUSWphq_Xyz8Pc4koTm73CdfFahryNWJFgc45TJM5fUvsIAAhSgIpvqImyxjEk" alt="Winter Wear Jackets, Hoodies and Shawls" class="w-full h-32 object-cover" data-stitch-original-src="1b4e64d774334c08===../../images/cat_winter.jpg">
+            <div class="p-gutter-md flex flex-col gap-gutter-xs">
+              <span class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Winter Wear</span>
+              <span class="font-label text-label-md text-brand-amber-dark tabular-nums" data-design-text-token="label-md">From ₹549</span>
+            </div>
+          </a>
+
+          <!-- Category 5: Party Wear -->
+          <a href="#party" class="w-[152px] shrink-0 snap-start bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBf4M7okjZlioiH2sAljYmLkIJ1jNp1uzwUfarFKhOqOPyUxWIJoKDBddgjbAQ5Bn89LhKjwvmd7yScCsakKNOUpSNBgEPaK_rKhHGJ-WQvfrZEXgVpvNikZS3b8fcYcu-5FZNxziTq-ZVhQ4bLSM1UfBiHUkQMRX_reaw_-s699GTE7LWarfeGjhbxF_ZyvMspyrf-U2G1OZ_6RRnxgYJ26xXpl75zX0R-yhsxty5mDR5Lzw" alt="Party Wear Festive and Wedding Suits" class="w-full h-32 object-cover" data-stitch-original-src="ece59a266f15e4bd===../../images/cat_party.jpg">
+            <div class="p-gutter-md flex flex-col gap-gutter-xs">
+              <span class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Party Wear</span>
+              <span class="font-label text-label-md text-brand-amber-dark tabular-nums" data-design-text-token="label-md">From ₹849</span>
+            </div>
+          </a>
+
+          <!-- Category 6: Under ₹999 -->
+          <a href="#under-999" class="relative w-[152px] shrink-0 snap-start bg-surface-container-lowest border border-live-red rounded-lg overflow-hidden flex flex-col">
+            <span class="absolute top-2 left-2 inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-live-red text-on-live-red">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">HOT DEALS</span>
+            </span>
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBwy2p0nN6yknl2RlJNokfkht2BqXh6KOqPqqrj0pfhz4qHYLKz4s5T9SeU8iS08V1gsyJygpVdWGGbkk7B813toOyeVh4aTMJ8Ip3btT5FeyJ4SaRXE4NaZ4e1wHZTjPP4mYZEhgMKOaK01WuMR968SA7PID0CrgVhuUBy7nZbTVx6hI7dBULsTzqrDcpvSgTMeLUjj0COVakJrKMn_AWlBG8Fb7_0n1uKs5yP0sLmmY-dMg" alt="Under 999 Best Budget Picks" class="w-full h-32 object-cover" data-stitch-original-src="11ad269720abfc43===../../images/cat_deals.jpg">
+            <div class="p-gutter-md flex flex-col gap-gutter-xs">
+              <span class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Under ₹999</span>
+              <span class="font-label text-label-md text-on-live-red-soft tabular-nums" data-design-text-token="label-md">From ₹99</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- STEP 4: Punchy Animated Daily Live Sale Lead Banner -->
+      <section id="live-sale" class="px-page-margin">
+        <div class="relative overflow-hidden rounded-lg bg-gradient-to-r from-live-red to-brand-amber-dark text-on-live-red p-gutter-lg flex flex-col gap-gutter-lg">
+          <!-- Diagonal Shimmer Sweep -->
+          <div class="live-shimmer pointer-events-none absolute inset-y-0 left-0 w-1/3 bg-gradient-to-r from-transparent via-surface-container-lowest/20 to-transparent" aria-hidden="true"></div>
+
+          <div class="relative flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest text-on-live-red-soft">
+              <span class="w-2.5 h-2.5 rounded-full bg-live-red animate-pulse" aria-hidden="true"></span>
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">LIVE DAILY</span>
+            </span>
+
+            <div class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-primary text-on-primary tabular-nums">
+              <span class="material-symbols-outlined" aria-hidden="true">schedule</span>
+              <span id="live-countdown-mobile" class="font-label text-label-sm" data-design-text-token="label-sm">NEXT LIVE IN 02:14:35</span>
+            </div>
+          </div>
+
+          <div class="relative flex flex-col gap-gutter-sm">
+            <h2 class="font-display text-headline-lg-mobile text-on-live-red text-balance" data-design-text-token="headline-lg-mobile">
+              DAILY LIVE SALE — SABSE SASTE RATES!
+            </h2>
+            <p class="font-body text-body-md text-on-live-red text-pretty" data-design-text-token="body-md">
+              Join our YouTube Live &amp; get wholesale deals directly from our Dwarka Sector 1 store.
+            </p>
+          </div>
+
+          <!-- Live Schedule Pills -->
+          <div class="relative flex flex-wrap items-center gap-gutter-sm">
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest text-on-surface font-label text-label-sm tabular-nums" data-design-text-token="label-sm">10:30 AM</span>
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-brand-amber-soft text-on-brand-amber-soft font-label text-label-sm tabular-nums" data-design-text-token="label-sm">3:00 PM SPECIAL</span>
+            <span class="px-gutter-md py-gutter-xs rounded-full bg-surface-container-lowest text-on-surface font-label text-label-sm tabular-nums" data-design-text-token="label-sm">6:00 PM</span>
+          </div>
+
+          <!-- Dual Lead-Gen CTAs -->
+          <div class="relative flex flex-col gap-gutter-sm">
+            <a href="https://www.youtube.com/@lordshivcollection515" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg py-gutter-md rounded bg-surface-container-lowest text-on-surface hover:bg-surface-container-low transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-live-red" aria-hidden="true">play_circle</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Watch Live on YouTube</span>
+            </a>
+
+            <a href="https://wa.me/919649055361?text=Hi!%20Please%20add%20me%20to%20your%20Daily%20Live%20Sale%20WhatsApp%20alerts." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg py-gutter-md rounded bg-whatsapp-green text-on-whatsapp-green hover:bg-whatsapp-green-deep hover:text-on-whatsapp-green-deep transition-colors duration-state-change ease-state-change">
+              <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.344-5.109-4.484-5.266-4.688-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.625-.391.828-.391.203 0 .406 0 .594.016.188.016.438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.516-.156.172-.328.391-.469.531-.156.156-.313.328-.141.641.172.313.781 1.297 1.672 2.094 1.156 1.031 2.125 1.344 2.438 1.5.313.156.484.125.672-.078.188-.203.781-.906.984-1.219.203-.313.422-.266.703-.156.281.109 1.797.844 2.109 1s.516.234.594.359c.078.125.078.734-.172 1.438z"></path>
+              </svg>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Get WhatsApp Live Alert</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 5: Trending & Best Sellers Grid (2-Col Mobile) -->
+      <section id="trending" class="px-page-margin flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-md">
+          <div>
+            <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">
+              Trending &amp; Best Sellers
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              Wholesale rates • Free Delivery &amp; COD
+            </p>
+          </div>
+          <a href="#shop" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-brand-amber-dark shrink-0" data-design-text-token="label-lg">
+            <span>View All</span>
+            <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-md items-stretch">
+          <!-- Product 1 -->
+          <article class="bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden flex flex-col justify-between">
+            <div class="flex flex-col">
+              <div class="relative aspect-[3/4] overflow-hidden bg-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC5vSdVLzQsfyNQgylWc0Esu2hhwP2kYZK8TRdN4UIJo-KdmsfW919bGLYhlhHNiEmxIjK-UPJ-2TuA3GWL3pB7jggw_Z51eu8H2zwD4B_5c3XQmUIGaLCMgRF-7jMU3bxOELWGMN47HRbfVeXkf3fxtVzRySyYBi_fjsJzltE5y084pc5jbkypCo4qQsGO1pA8mk5IXNXFN6U4g5l3duMJSwGl5SAwDmI_OYxakhJpomfNq_Hqzpa_AkRE0w" alt="Embroidered Ladies Suit Set with Dupatta" class="w-full h-full object-cover" data-stitch-original-src="6d682e9340677e2d===../../images/prod_suit_mustard.jpg">
+                <span class="absolute top-2 left-2 px-gutter-sm py-gutter-xs rounded-full bg-live-red text-on-live-red font-label text-label-sm tabular-nums" data-design-text-token="label-sm">-24% OFF</span>
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-title-md text-on-surface line-clamp-2" data-design-text-token="title-md">Embroidered Ladies Suit Set with Dupatta</h3>
+                <div class="flex flex-wrap items-baseline gap-gutter-xs tabular-nums">
+                  <span class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">₹649</span>
+                  <span class="font-body text-body-md text-outline line-through" data-design-text-token="body-md">₹850</span>
+                </div>
+                <span class="font-label text-label-sm text-whatsapp-green-deep" data-design-text-token="label-sm">Free Delivery</span>
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">S • M • L • XL • XXL</span>
+              </div>
+            </div>
+            <div class="px-gutter-md pb-gutter-md flex items-center gap-gutter-xs">
+              <button type="button" data-add-bag="Embroidered Ladies Suit Set" class="flex-1 inline-flex items-center justify-center min-h-[44px] px-gutter-sm rounded bg-primary text-on-primary font-label text-label-md hover:bg-primary-hover transition-colors duration-state-change ease-state-change" data-design-text-token="label-md">Add to Bag</button>
+              <a href="https://wa.me/919649055361?text=Hi%2C%20I%20want%20to%20order%20Embroidered%20Ladies%20Suit%20Set%20(%E2%82%B9649)" target="_blank" rel="noopener noreferrer" aria-label="Order Embroidered Ladies Suit Set on WhatsApp" class="inline-flex items-center justify-center w-[44px] h-[44px] rounded bg-whatsapp-green text-on-whatsapp-green shrink-0">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.344-5.109-4.484-5.266-4.688-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.625-.391.828-.391.203 0 .406 0 .594.016.188.016.438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.516-.156.172-.328.391-.469.531-.156.156-.313.328-.141.641.172.313.781 1.297 1.672 2.094 1.156 1.031 2.125 1.344 2.438 1.5.313.156.484.125.672-.078.188-.203.781-.906.984-1.219.203-.313.422-.266.703-.156.281.109 1.797.844 2.109 1s.516.234.594.359c.078.125.078.734-.172 1.438z"></path></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Product 2 -->
+          <article class="bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden flex flex-col justify-between">
+            <div class="flex flex-col">
+              <div class="relative aspect-[3/4] overflow-hidden bg-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBZz952QkbRhXnL6c0bUs4lDe5LePIwqn_otGwUEjEUdQG3r3DVKB7Wz9TG1uUNDMwDHP18E3MI_9WAQiTiXaQXjA8938B424hXLcY7w7CeH857_cgBWXbIVdKuvqKr-I6h5ixTuV7gDtBzy-OIrozWsF5cu-crgexq-xfHOA9AUfVg87cm_aK0I6hkB-xklm_l-9Q4Td0aqq5361SE_OXludFt3V75SaabsbxiFLUZIBZp2f8DFy_exPCejLlE" alt="Pakistani Designer Party Wear Suit" class="w-full h-full object-cover" data-stitch-original-src="ef46ee032ebc899a===../../images/prod_pakistani_teal.jpg">
+                <span class="absolute top-2 left-2 px-gutter-sm py-gutter-xs rounded-full bg-live-red text-on-live-red font-label text-label-sm tabular-nums" data-design-text-token="label-sm">-29% OFF</span>
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-title-md text-on-surface line-clamp-2" data-design-text-token="title-md">Pakistani Designer Party Wear Suit</h3>
+                <div class="flex flex-wrap items-baseline gap-gutter-xs tabular-nums">
+                  <span class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">₹849</span>
+                  <span class="font-body text-body-md text-outline line-through" data-design-text-token="body-md">₹1,199</span>
+                </div>
+                <span class="font-label text-label-sm text-whatsapp-green-deep" data-design-text-token="label-sm">Free Delivery</span>
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">M • L • XL • XXL</span>
+              </div>
+            </div>
+            <div class="px-gutter-md pb-gutter-md flex items-center gap-gutter-xs">
+              <button type="button" data-add-bag="Pakistani Designer Suit" class="flex-1 inline-flex items-center justify-center min-h-[44px] px-gutter-sm rounded bg-primary text-on-primary font-label text-label-md hover:bg-primary-hover transition-colors duration-state-change ease-state-change" data-design-text-token="label-md">Add to Bag</button>
+              <a href="https://wa.me/919649055361?text=Hi%2C%20I%20want%20to%20order%20Pakistani%20Designer%20Party%20Wear%20Suit%20(%E2%82%B9849)" target="_blank" rel="noopener noreferrer" aria-label="Order Pakistani Designer Suit on WhatsApp" class="inline-flex items-center justify-center w-[44px] h-[44px] rounded bg-whatsapp-green text-on-whatsapp-green shrink-0">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.344-5.109-4.484-5.266-4.688-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.625-.391.828-.391.203 0 .406 0 .594.016.188.016.438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.516-.156.172-.328.391-.469.531-.156.156-.313.328-.141.641.172.313.781 1.297 1.672 2.094 1.156 1.031 2.125 1.344 2.438 1.5.313.156.484.125.672-.078.188-.203.781-.906.984-1.219.203-.313.422-.266.703-.156.281.109 1.797.844 2.109 1s.516.234.594.359c.078.125.078.734-.172 1.438z"></path></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Product 3 -->
+          <article class="bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden flex flex-col justify-between">
+            <div class="flex flex-col">
+              <div class="relative aspect-[3/4] overflow-hidden bg-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBpFw3dSDXjwrWFRw3qx_3D1hHFlqvnMwIh6dDTZ2JL1QrpltdKV_2AbmgEX3I88RG89zhRDWu2hTJ3WpAvDdqCGsHZhu4ucDs_rtfinSgKd8P0BVx6AkFO0bUT1Y0dD5xt3fwlMPN1eSGy0PDGlbJTt_vQNnouXhUfPYeP4-4urxNsxwb12dh2ojAyVTjZsqJ9rnXAlQfm2d5iOhKsHxuGg644j4c-HXifqS2VJLwX63Wpy15UZZre" alt="Men&#39;s Formal and Party Coat Pant 2-Piece" class="w-full h-full object-cover" data-stitch-original-src="d5372b7bd96e4c52===../../images/prod_coat_pant.jpg">
+                <span class="absolute top-2 left-2 px-gutter-sm py-gutter-xs rounded-full bg-live-red text-on-live-red font-label text-label-sm tabular-nums" data-design-text-token="label-sm">-67% OFF</span>
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-title-md text-on-surface line-clamp-2" data-design-text-token="title-md">Men&#39;s Formal &amp; Party Coat Pant 2-Piece</h3>
+                <div class="flex flex-wrap items-baseline gap-gutter-xs tabular-nums">
+                  <span class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">₹1,499</span>
+                  <span class="font-body text-body-md text-outline line-through" data-design-text-token="body-md">₹4,599</span>
+                </div>
+                <span class="font-label text-label-sm text-whatsapp-green-deep" data-design-text-token="label-sm">Free Delivery</span>
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">38 • 40 • 42 • 44</span>
+              </div>
+            </div>
+            <div class="px-gutter-md pb-gutter-md flex items-center gap-gutter-xs">
+              <button type="button" data-add-bag="Men&#39;s Coat Pant 2-Piece" class="flex-1 inline-flex items-center justify-center min-h-[44px] px-gutter-sm rounded bg-primary text-on-primary font-label text-label-md hover:bg-primary-hover transition-colors duration-state-change ease-state-change" data-design-text-token="label-md">Add to Bag</button>
+              <a href="https://wa.me/919649055361?text=Hi%2C%20I%20want%20to%20order%20Men&#39;s%20Coat%20Pant%202-Piece%20(%E2%82%B91%2C499)" target="_blank" rel="noopener noreferrer" aria-label="Order Men&#39;s Coat Pant on WhatsApp" class="inline-flex items-center justify-center w-[44px] h-[44px] rounded bg-whatsapp-green text-on-whatsapp-green shrink-0">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.344-5.109-4.484-5.266-4.688-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.625-.391.828-.391.203 0 .406 0 .594.016.188.016.438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.516-.156.172-.328.391-.469.531-.156.156-.313.328-.141.641.172.313.781 1.297 1.672 2.094 1.156 1.031 2.125 1.344 2.438 1.5.313.156.484.125.672-.078.188-.203.781-.906.984-1.219.203-.313.422-.266.703-.156.281.109 1.797.844 2.109 1s.516.234.594.359c.078.125.078.734-.172 1.438z"></path></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Product 4 -->
+          <article class="bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden flex flex-col justify-between">
+            <div class="flex flex-col">
+              <div class="relative aspect-[3/4] overflow-hidden bg-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBxupWO4AxerbpnK1XXa5DCVbRBG-6v1Prjmk3d_eK8tQpDRDNvOmHMPFtndugjHN0frJTP7d_ouV8uCYKH2kRFTcOa2wZJHRXbi8LaMC2ry_swkFTP6blmE48DyluvyBs1k_EW8Pv2PZPDEuEb0XliWqTiJTipT4cZNy_ab7EMqrnjs7VG40OS965A6dCnf5-ynEfQ87qQhETV0pSF3fwkIcfuxivSnvYBTmW66Foew0Jm5Z5uhoByxg" alt="Girls Princess Party Wear Gown" class="w-full h-full object-cover" data-stitch-original-src="3733c6afaee02196===../../images/prod_girls_gown.jpg">
+                <span class="absolute top-2 left-2 px-gutter-sm py-gutter-xs rounded-full bg-live-red text-on-live-red font-label text-label-sm tabular-nums" data-design-text-token="label-sm">-33% OFF</span>
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-title-md text-on-surface line-clamp-2" data-design-text-token="title-md">Girls Princess Party Wear Gown</h3>
+                <div class="flex flex-wrap items-baseline gap-gutter-xs tabular-nums">
+                  <span class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">₹799</span>
+                  <span class="font-body text-body-md text-outline line-through" data-design-text-token="body-md">₹1,199</span>
+                </div>
+                <span class="font-label text-label-sm text-whatsapp-green-deep" data-design-text-token="label-sm">Free Delivery</span>
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">22 • 24 • 26 • 28 • 30</span>
+              </div>
+            </div>
+            <div class="px-gutter-md pb-gutter-md flex items-center gap-gutter-xs">
+              <button type="button" data-add-bag="Girls Princess Gown" class="flex-1 inline-flex items-center justify-center min-h-[44px] px-gutter-sm rounded bg-primary text-on-primary font-label text-label-md hover:bg-primary-hover transition-colors duration-state-change ease-state-change" data-design-text-token="label-md">Add to Bag</button>
+              <a href="https://wa.me/919649055361?text=Hi%2C%20I%20want%20to%20order%20Girls%20Princess%20Party%20Wear%20Gown%20(%E2%82%B9799)" target="_blank" rel="noopener noreferrer" aria-label="Order Girls Princess Gown on WhatsApp" class="inline-flex items-center justify-center w-[44px] h-[44px] rounded bg-whatsapp-green text-on-whatsapp-green shrink-0">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.344-5.109-4.484-5.266-4.688-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.625-.391.828-.391.203 0 .406 0 .594.016.188.016.438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.516-.156.172-.328.391-.469.531-.156.156-.313.328-.141.641.172.313.781 1.297 1.672 2.094 1.156 1.031 2.125 1.344 2.438 1.5.313.156.484.125.672-.078.188-.203.781-.906.984-1.219.203-.313.422-.266.703-.156.281.109 1.797.844 2.109 1s.516.234.594.359c.078.125.078.734-.172 1.438z"></path></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Product 5 -->
+          <article class="bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden flex flex-col justify-between">
+            <div class="flex flex-col">
+              <div class="relative aspect-[3/4] overflow-hidden bg-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBM7Qg7SYe7taq8eCtKWUq9CP6raebxFUP2frGy2srrbE8jklA0ewrLygpMaf0h1GGYh0Su4YLHevQRfe1ZDTtPFHOvLB-foAYqWYPObPWirBzgUJPLkROMFzHim9gIKTZxpVqdKeuCKixIEjzduCx2YarEyKycDgnFcdWkGyKkAGvvYt1zKbE1RGHLOMFWAqSmFmvgyzr2xbExC3gOvOR1mTtoIjSIXJ-ilC7GsXQTgytz5-YOBDIO2SyhIuM" alt="Kashmiri Warm Winter Woollen Suit" class="w-full h-full object-cover" data-stitch-original-src="b347d82706ffe0f2===../../images/prod_kashmiri_wine.jpg">
+                <span class="absolute top-2 left-2 px-gutter-sm py-gutter-xs rounded-full bg-live-red text-on-live-red font-label text-label-sm tabular-nums" data-design-text-token="label-sm">-27% OFF</span>
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-title-md text-on-surface line-clamp-2" data-design-text-token="title-md">Kashmiri Warm Winter Woollen Suit</h3>
+                <div class="flex flex-wrap items-baseline gap-gutter-xs tabular-nums">
+                  <span class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">₹1,099</span>
+                  <span class="font-body text-body-md text-outline line-through" data-design-text-token="body-md">₹1,499</span>
+                </div>
+                <span class="font-label text-label-sm text-whatsapp-green-deep" data-design-text-token="label-sm">Free Delivery</span>
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">S • M • L • XL • XXL</span>
+              </div>
+            </div>
+            <div class="px-gutter-md pb-gutter-md flex items-center gap-gutter-xs">
+              <button type="button" data-add-bag="Kashmiri Winter Suit" class="flex-1 inline-flex items-center justify-center min-h-[44px] px-gutter-sm rounded bg-primary text-on-primary font-label text-label-md hover:bg-primary-hover transition-colors duration-state-change ease-state-change" data-design-text-token="label-md">Add to Bag</button>
+              <a href="https://wa.me/919649055361?text=Hi%2C%20I%20want%20to%20order%20Kashmiri%20Winter%20Suit%20(%E2%82%B91%2C099)" target="_blank" rel="noopener noreferrer" aria-label="Order Kashmiri Winter Suit on WhatsApp" class="inline-flex items-center justify-center w-[44px] h-[44px] rounded bg-whatsapp-green text-on-whatsapp-green shrink-0">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.344-5.109-4.484-5.266-4.688-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.625-.391.828-.391.203 0 .406 0 .594.016.188.016.438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.516-.156.172-.328.391-.469.531-.156.156-.313.328-.141.641.172.313.781 1.297 1.672 2.094 1.156 1.031 2.125 1.344 2.438 1.5.313.156.484.125.672-.078.188-.203.781-.906.984-1.219.203-.313.422-.266.703-.156.281.109 1.797.844 2.109 1s.516.234.594.359c.078.125.078.734-.172 1.438z"></path></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Product 6 -->
+          <article class="bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden flex flex-col justify-between">
+            <div class="flex flex-col">
+              <div class="relative aspect-[3/4] overflow-hidden bg-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBzbBGCeSaPgA6ND75eYrJcWXJxTVuH9mADrNXD4JU73KB4kU0II8atRyx9svIPzNKHhjMCIot5k807vONvexlRGG2XE4rSB8mcDKWVLQFXbMkIo3DmsLLS0PZbCuEXNH67rY3dK81eBJere6izxnR95Fd8MaSp_bTfHHgLQdDqFnhxgvvhxT0d_qxsCbEJyqJ_t-FHj80wnFLyQ-ucxfNqb5mr9RkiZpGKHj11eJZ3QVU_TUyg9yEvvxzT" alt="Men&#39;s Everyday Cotton Round-Neck T-Shirt" class="w-full h-full object-cover" data-stitch-original-src="f7f90f28de7137eb===../../images/prod_mens_tshirt.jpg">
+                <span class="absolute top-2 left-2 px-gutter-sm py-gutter-xs rounded-full bg-live-red text-on-live-red font-label text-label-sm tabular-nums" data-design-text-token="label-sm">LOOT ₹99</span>
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-title-md text-on-surface line-clamp-2" data-design-text-token="title-md">Men&#39;s Everyday Cotton T-Shirt</h3>
+                <div class="flex flex-wrap items-baseline gap-gutter-xs tabular-nums">
+                  <span class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">₹99</span>
+                  <span class="font-body text-body-md text-outline line-through" data-design-text-token="body-md">₹249</span>
+                </div>
+                <span class="font-label text-label-sm text-whatsapp-green-deep" data-design-text-token="label-sm">Free Delivery</span>
+                <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">M • L • XL • XXL</span>
+              </div>
+            </div>
+            <div class="px-gutter-md pb-gutter-md flex items-center gap-gutter-xs">
+              <button type="button" data-add-bag="Men&#39;s Cotton T-Shirt" class="flex-1 inline-flex items-center justify-center min-h-[44px] px-gutter-sm rounded bg-primary text-on-primary font-label text-label-md hover:bg-primary-hover transition-colors duration-state-change ease-state-change" data-design-text-token="label-md">Add to Bag</button>
+              <a href="https://wa.me/919649055361?text=Hi%2C%20I%20want%20to%20order%20Men&#39;s%20Cotton%20T-Shirt%20(%E2%82%B999)" target="_blank" rel="noopener noreferrer" aria-label="Order Men&#39;s Cotton T-Shirt on WhatsApp" class="inline-flex items-center justify-center w-[44px] h-[44px] rounded bg-whatsapp-green text-on-whatsapp-green shrink-0">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.344-5.109-4.484-5.266-4.688-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.625-.391.828-.391.203 0 .406 0 .594.016.188.016.438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.516-.156.172-.328.391-.469.531-.156.156-.313.328-.141.641.172.313.781 1.297 1.672 2.094 1.156 1.031 2.125 1.344 2.438 1.5.313.156.484.125.672-.078.188-.203.781-.906.984-1.219.203-.313.422-.266.703-.156.281.109 1.797.844 2.109 1s.516.234.594.359c.078.125.078.734-.172 1.438z"></path></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- STEP 6: Mapped Social Media Feed (YouTube + Instagram + Facebook) -->
+      <section id="social-feed" class="bg-surface-container-lowest border-y border-outline-variant py-gutter-xl px-page-margin flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">
+            Watch &amp; Shop — Live Reels &amp; Updates
+          </h2>
+          <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+            Tap any video card to preview and order directly on WhatsApp
+          </p>
+        </div>
+
+        <!-- Platform Filter Tabs -->
+        <div class="flex overflow-x-auto gap-gutter-sm no-scrollbar" role="tablist" aria-label="Filter social updates">
+          <button type="button" data-social-filter="all" class="social-tab min-h-[44px] px-gutter-lg rounded-full bg-primary text-on-primary font-label text-label-md shrink-0" data-design-text-token="label-md">All Updates</button>
+          <button type="button" data-social-filter="youtube" class="social-tab min-h-[44px] px-gutter-lg rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant font-label text-label-md shrink-0" data-design-text-token="label-md">YouTube</button>
+          <button type="button" data-social-filter="instagram" class="social-tab min-h-[44px] px-gutter-lg rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant font-label text-label-md shrink-0" data-design-text-token="label-md">Instagram</button>
+          <button type="button" data-social-filter="facebook" class="social-tab min-h-[44px] px-gutter-lg rounded-full bg-surface-container-low text-on-surface-variant border border-outline-variant font-label text-label-md shrink-0" data-design-text-token="label-md">Facebook</button>
+        </div>
+
+        <!-- Featured 16:9 Card 1: YouTube Live -->
+        <button type="button" data-social-card data-platform="youtube" data-title="Live Daily 10:30 AM — Ladies Suit &amp; Kurti Store Tour" data-offer="LIVE DAILY 10:30 AM • SUITS FROM ₹499" data-img="../../images/social_yt_live.jpg" data-platform-label="YouTube Live" class="group relative w-full aspect-video rounded-xl overflow-hidden border border-outline-variant text-left bg-surface-container-low">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrA-5RWhd_-av_7u2RPzEy3wn13kWfG9myRzdM0moj-Sq5-ZysyLrfsA8MMyVTV5X-KQmWByDy4lMELr0Prq5kAQ7kmUD7ckt6sSFUlClRPP6jM322qFU0nrEC3QDc1orJG9YWqQRnDMunFwMAaItGx6Skgfm8DbAHm8UaAf_aWyW0AceKUk4VPhlQ8zE8Li7-d5nyxUYrVdShLTMNEyXSNiaNpj-E15C96KJKNnIlykkH8BqcfhFos9kw" alt="Shopkeeper holding folded embroidered ladies suits inside Dwarka store" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-drawer-enter ease-drawer-enter" data-stitch-original-src="3ead6cbdcea90ab6===../../images/social_yt_live.jpg">
+          <span class="absolute top-3 left-3 inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-live-red text-on-live-red font-label text-label-sm" data-design-text-token="label-sm">YouTube</span>
+          <span class="absolute inset-0 flex items-center justify-center">
+            <span class="w-12 h-12 rounded-full bg-surface-container-lowest/90 text-on-surface flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-state-change ease-state-change">
+              <span class="material-symbols-outlined" aria-hidden="true">play_arrow</span>
+            </span>
+          </span>
+          <div class="absolute inset-x-0 bottom-0 p-gutter-md bg-gradient-to-t from-primary via-primary/90 to-transparent flex flex-col gap-gutter-xs">
+            <span class="self-start px-gutter-sm py-gutter-xs rounded bg-live-red text-on-live-red font-label text-label-sm" data-design-text-token="label-sm">LIVE DAILY 10:30 AM • SUITS FROM ₹499</span>
+            <span class="font-headline text-title-md text-on-primary line-clamp-2" data-design-text-token="title-md">Today&#39;s Live Store Haul — Ladies Suits &amp; Kurtis</span>
+          </div>
+        </button>
+
+        <!-- Horizontal 9:16 Swipe Carousel on Mobile -->
+        <div class="flex overflow-x-auto snap-x snap-mandatory gap-gutter-md pb-gutter-xs no-scrollbar">
+          <!-- Social Card 2: Instagram Reel -->
+          <button type="button" data-social-card data-platform="instagram" data-title="₹850 Wala Embroidered Suit Set — In-Store Counter Deal" data-offer="₹850 WALA JUST ₹649" data-img="../../images/social_ig_suits.jpg" data-platform-label="Instagram Reel" class="group relative w-[220px] aspect-[9/16] shrink-0 snap-start rounded-lg overflow-hidden border border-outline-variant text-left bg-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBQ46Z4bZiyDMV_YSWgHCgdMmUcbA48G-l1k4aFyKa_a8B-IhO9UTH0jmmHRSsAMNKBQrKRhoJPjDaUuIkC632pLMlb2-nNmkLXb3chKGRvrYFTe_fxXgmb4hrTTRmpR0g5ff5T3y6AWzMlws28z8_nMo2M0h70KjbryUU4X_3OX_B95HYyLSS4kRSwFgLs2tAvPuCW-uRVOlVnbxa9jXjaQAzwmJDGtLCahK2XjhEO9ia6wB1-KSbByA" alt="Bright folded embroidered suit sets on shop counter" class="w-full h-full object-cover" data-stitch-original-src="00c912379cc0f022===../../images/social_ig_suits.jpg">
+            <span class="absolute top-3 left-3 inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-sm" data-design-text-token="label-sm">Instagram</span>
+            <span class="absolute inset-0 flex items-center justify-center">
+              <span class="w-12 h-12 rounded-full bg-surface-container-lowest/90 text-on-surface flex items-center justify-center shadow-lg">
+                <span class="material-symbols-outlined" aria-hidden="true">play_arrow</span>
+              </span>
+            </span>
+            <div class="absolute inset-x-0 bottom-0 p-gutter-md bg-gradient-to-t from-primary via-primary/90 to-transparent flex flex-col gap-gutter-xs">
+              <span class="self-start px-gutter-sm py-gutter-xs rounded bg-live-red text-on-live-red font-label text-label-sm" data-design-text-token="label-sm">₹850 WALA JUST ₹649</span>
+              <span class="font-headline text-title-md text-on-primary line-clamp-2" data-design-text-token="title-md">Embroidered Suit Sets — Counter Reel</span>
+            </div>
+          </button>
+
+          <!-- Social Card 3: Instagram Dispatch Proof -->
+          <button type="button" data-social-card data-platform="instagram" data-title="Daily Parcel Dispatch Proof — Dwarka Sector 1 Counter" data-offer="DAILY PARCEL DISPATCH • DWARKA SEC-1" data-img="../../images/social_ig_dispatch.jpg" data-platform-label="Instagram Reel" class="group relative w-[220px] aspect-[9/16] shrink-0 snap-start rounded-lg overflow-hidden border border-outline-variant text-left bg-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCLe20Xpms3S0d-ZRnXbvDsR6zLTh1wdJJaXROlYLgSy6Pm8LtiSF19Qs6rHDNOJULODd3E-4m044US1IXKaBOPQ2Ne2Rg2rybLufWx4MLXcaddQgSOY3H6l-_De6KfbQS_BPjVXROQPEunrdS9jUt6VdcOi2J-YNtCqh-kDRUc9WszkwLtQKCJu9TBCWEqNOm-lDLi62p3UreXhmQ3_uqMmQlaDuY88I0by1xDZb1I1fM-GaupfTSgwaTrKPc" alt="Packed and taped shipping parcels stacked on store counter" class="w-full h-full object-cover" data-stitch-original-src="acb2c2121c01e188===../../images/social_ig_dispatch.jpg">
+            <span class="absolute top-3 left-3 inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-sm" data-design-text-token="label-sm">Instagram</span>
+            <span class="absolute inset-0 flex items-center justify-center">
+              <span class="w-12 h-12 rounded-full bg-surface-container-lowest/90 text-on-surface flex items-center justify-center shadow-lg">
+                <span class="material-symbols-outlined" aria-hidden="true">play_arrow</span>
+              </span>
+            </span>
+            <div class="absolute inset-x-0 bottom-0 p-gutter-md bg-gradient-to-t from-primary via-primary/90 to-transparent flex flex-col gap-gutter-xs">
+              <span class="self-start px-gutter-sm py-gutter-xs rounded bg-whatsapp-green-soft text-on-whatsapp-green-soft font-label text-label-sm" data-design-text-token="label-sm">DAILY PARCEL DISPATCH • DWARKA SEC-1</span>
+              <span class="font-headline text-title-md text-on-primary line-clamp-2" data-design-text-token="title-md">Today&#39;s All-India Dispatch Parcels</span>
+            </div>
+          </button>
+
+          <!-- Social Card 4: YouTube Short -->
+          <button type="button" data-social-card data-platform="youtube" data-title="Men&#39;s Coat Pant &amp; Winter Jackets on Store Racks" data-offer="COAT PANT ₹1,499 (MRP ₹4,599)" data-img="../../images/social_yt_coat_pant.jpg" data-platform-label="YouTube Short" class="group relative w-[220px] aspect-[9/16] shrink-0 snap-start rounded-lg overflow-hidden border border-outline-variant text-left bg-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCs2VZ_06TW6F8kwQIFlhsLqtzcInhufcMEsesBNCy6LtDP6Nje8WMU3lrmxePf_nqHvD16sdbngOXusW8lfIU3wmt83mbT9cAsCbhX7V7XvZ5B1Hx4oYPQNs6-tqvy2zvA6Mv5F0PAZo-aK4NnvLTIZy70OMM9o9dptV6GQSIfMvUvUijngReqwXdD_HscTx58A3b4-S-FfoTg7xmLQJtokFcwTlf4UwlFpdSbGnlejeiztLSQNIB47ZS3asKR" alt="Inside-shop rack display of men&#39;s coat-pant sets and winter jackets" class="w-full h-full object-cover" data-stitch-original-src="ee9d35c89c4c5681===../../images/social_yt_coat_pant.jpg">
+            <span class="absolute top-3 left-3 inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-live-red text-on-live-red font-label text-label-sm" data-design-text-token="label-sm">YouTube</span>
+            <span class="absolute inset-0 flex items-center justify-center">
+              <span class="w-12 h-12 rounded-full bg-surface-container-lowest/90 text-on-surface flex items-center justify-center shadow-lg">
+                <span class="material-symbols-outlined" aria-hidden="true">play_arrow</span>
+              </span>
+            </span>
+            <div class="absolute inset-x-0 bottom-0 p-gutter-md bg-gradient-to-t from-primary via-primary/90 to-transparent flex flex-col gap-gutter-xs">
+              <span class="self-start px-gutter-sm py-gutter-xs rounded bg-brand-amber-soft text-on-brand-amber-soft font-label text-label-sm" data-design-text-token="label-sm">COAT PANT ₹1,499 (MRP ₹4,599)</span>
+              <span class="font-headline text-title-md text-on-primary line-clamp-2" data-design-text-token="title-md">Men&#39;s Coat Pant &amp; Winter Rack</span>
+            </div>
+          </button>
+
+          <!-- Social Card 5: Facebook Deal -->
+          <button type="button" data-social-card data-platform="facebook" data-title="Kids Party Wear Gowns &amp; Winter Sets on Store Racks" data-offer="KIDS WEAR FROM ₹485" data-img="../../images/social_fb_kids.jpg" data-platform-label="Facebook Update" class="group relative w-[220px] aspect-[9/16] shrink-0 snap-start rounded-lg overflow-hidden border border-outline-variant text-left bg-surface-container-low">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBig-DkqzaDTdFKTsr_L0RZgQvifead3NbFifad9mRk2Oid63GCWKiqNZ78c1d6a-GzUw2NFWEYe64kBwtAzqU1WOEp3BA78KR07v9ZKY-eArBvft453G8YrMj-jgEupdN-RyzvSKYxx7hn71Jpbul5461RVK_ZVkfM6zqilR42ukeOLrCFrhHVSXRiaJQ5a_OTrXllhCPOUl3F6EslLCmYpiaU95MNbeknD4UC_bh6xTcbsJoFdcuK7Q" alt="Colorful kids party wear gowns and winter sets on store racks" class="w-full h-full object-cover" data-stitch-original-src="db96e6073e7ecf66===../../images/social_fb_kids.jpg">
+            <span class="absolute top-3 left-3 inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-primary text-on-primary font-label text-label-sm" data-design-text-token="label-sm">Facebook</span>
+            <span class="absolute inset-0 flex items-center justify-center">
+              <span class="w-12 h-12 rounded-full bg-surface-container-lowest/90 text-on-surface flex items-center justify-center shadow-lg">
+                <span class="material-symbols-outlined" aria-hidden="true">play_arrow</span>
+              </span>
+            </span>
+            <div class="absolute inset-x-0 bottom-0 p-gutter-md bg-gradient-to-t from-primary via-primary/90 to-transparent flex flex-col gap-gutter-xs">
+              <span class="self-start px-gutter-sm py-gutter-xs rounded bg-brand-amber-soft text-on-brand-amber-soft font-label text-label-sm" data-design-text-token="label-sm">KIDS WEAR FROM ₹485</span>
+              <span class="font-headline text-title-md text-on-primary line-clamp-2" data-design-text-token="title-md">Kids Party Gowns &amp; Winter Sets</span>
+            </div>
+          </button>
+        </div>
+      </section>
+
+      <!-- STEP 7: Budget Deals Strip -->
+      <section id="budget-deals" class="px-page-margin flex flex-col gap-gutter-md">
+        <div class="flex items-end justify-between gap-gutter-sm">
+          <div>
+            <span class="font-label text-label-sm text-brand-amber-dark uppercase tracking-wider" data-design-text-token="label-sm">VALUE PICKS</span>
+            <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">
+              Budget Deals
+            </h2>
+          </div>
+          <a href="../shop-mobile/ShopMobile.html" class="font-label text-label-md text-brand-amber-dark shrink-0" data-design-text-token="label-md">View All →</a>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <a href="../shop-mobile/ShopMobile.html" class="bg-brand-amber-soft border border-brand-amber/30 rounded-xl p-gutter-md flex items-center justify-between gap-gutter-md shadow-sm">
+            <div class="flex flex-col gap-gutter-xs min-w-0">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="px-gutter-sm py-0.5 rounded-full bg-brand-amber-dark text-on-brand-amber-dark font-label text-label-sm" data-design-text-token="label-sm">POCKET FRIENDLY</span>
+                <span class="font-label text-label-sm text-on-brand-amber-soft tabular-nums" data-design-text-token="label-sm">From ₹99</span>
+              </div>
+              <span class="font-headline text-title-lg text-on-brand-amber-soft" data-design-text-token="title-lg">Under ₹499 Deals</span>
+              <span class="font-body text-body-md text-on-brand-amber-soft/90" data-design-text-token="body-md">Cotton T-shirts, daily kurtis &amp; budget picks</span>
+              <span class="mt-gutter-xs inline-flex items-center gap-1 font-label text-label-md text-brand-amber-dark" data-design-text-token="label-md">
+                <span>Shop Under ₹499</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </span>
+            </div>
+            <div class="w-20 h-24 rounded-lg overflow-hidden border border-surface-container-lowest shadow-sm shrink-0 bg-surface-container-lowest">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBzbBGCeSaPgA6ND75eYrJcWXJxTVuH9mADrNXD4JU73KB4kU0II8atRyx9svIPzNKHhjMCIot5k807vONvexlRGG2XE4rSB8mcDKWVLQFXbMkIo3DmsLLS0PZbCuEXNH67rY3dK81eBJere6izxnR95Fd8MaSp_bTfHHgLQdDqFnhxgvvhxT0d_qxsCbEJyqJ_t-FHj80wnFLyQ-ucxfNqb5mr9RkiZpGKHj11eJZ3QVU_TUyg9yEvvxzT" alt="Under ₹499 cotton T-shirts" class="w-full h-full object-cover" data-stitch-original-src="f7f90f28de7137eb===../../images/prod_mens_tshirt.jpg">
+            </div>
+          </a>
+
+          <a href="../shop-mobile/ShopMobile.html" class="bg-live-red-soft border border-live-red/20 rounded-xl p-gutter-md flex items-center justify-between gap-gutter-md shadow-sm">
+            <div class="flex flex-col gap-gutter-xs min-w-0">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="px-gutter-sm py-0.5 rounded-full bg-live-red text-on-live-red font-label text-label-sm" data-design-text-token="label-sm">FESTIVE &amp; WINTER</span>
+                <span class="font-label text-label-sm text-on-live-red-soft tabular-nums" data-design-text-token="label-sm">Save 60%</span>
+              </div>
+              <span class="font-headline text-title-lg text-on-live-red-soft" data-design-text-token="title-lg">Under ₹999 Party &amp; Winter</span>
+              <span class="font-body text-body-md text-on-live-red-soft/90" data-design-text-token="body-md">Designer suits, fleece hoodies &amp; kids gowns</span>
+              <span class="mt-gutter-xs inline-flex items-center gap-1 font-label text-label-md text-on-live-red-soft" data-design-text-token="label-md">
+                <span>Shop Under ₹999</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </span>
+            </div>
+            <div class="w-20 h-24 rounded-lg overflow-hidden border border-surface-container-lowest shadow-sm shrink-0 bg-surface-container-lowest">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrC5vSdVLzQsfyNQgylWc0Esu2hhwP2kYZK8TRdN4UIJo-KdmsfW919bGLYhlhHNiEmxIjK-UPJ-2TuA3GWL3pB7jggw_Z51eu8H2zwD4B_5c3XQmUIGaLCMgRF-7jMU3bxOELWGMN47HRbfVeXkf3fxtVzRySyYBi_fjsJzltE5y084pc5jbkypCo4qQsGO1pA8mk5IXNXFN6U4g5l3duMJSwGl5SAwDmI_OYxakhJpomfNq_Hqzpa_AkRE0w" alt="Party and winter outfits under ₹999" class="w-full h-full object-cover" data-stitch-original-src="6d682e9340677e2d===../../images/prod_suit_mustard.jpg">
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- STEP 7: 4 Trust Cards -->
+      <section id="trust-badges" class="px-page-margin flex flex-col gap-gutter-md">
+        <div>
+          <span class="font-label text-label-sm text-whatsapp-green-deep uppercase tracking-wider" data-design-text-token="label-sm">TRUSTED ACROSS INDIA</span>
+          <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">
+            Why Shop With Lord Shiv Collection
+          </h2>
+        </div>
+        <div class="grid grid-cols-2 gap-gutter-md items-stretch">
+          <div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-gutter-md flex flex-col gap-gutter-sm shadow-sm">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span class="w-10 h-10 rounded-full bg-whatsapp-green-soft text-on-whatsapp-green-soft inline-flex items-center justify-center">
+                <span class="material-symbols-outlined" aria-hidden="true">payments</span>
+              </span>
+              <span class="px-2 py-0.5 rounded-full bg-surface-container-low font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Safe Pay</span>
+            </div>
+            <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Cash on Delivery</h3>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Pay safely in cash when your parcel arrives</p>
+          </div>
+
+          <div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-gutter-md flex flex-col gap-gutter-sm shadow-sm">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span class="w-10 h-10 rounded-full bg-brand-amber-soft text-on-brand-amber-soft inline-flex items-center justify-center">
+                <span class="material-symbols-outlined" aria-hidden="true">local_shipping</span>
+              </span>
+              <span class="px-2 py-0.5 rounded-full bg-surface-container-low font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Zero Fee</span>
+            </div>
+            <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Free All-India Delivery</h3>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">No hidden shipping fee on any order</p>
+          </div>
+
+          <div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-gutter-md flex flex-col gap-gutter-sm shadow-sm">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span class="w-10 h-10 rounded-full bg-surface-container-low text-on-surface inline-flex items-center justify-center">
+                <span class="material-symbols-outlined" aria-hidden="true">verified</span>
+              </span>
+              <span class="px-2 py-0.5 rounded-full bg-surface-container-low font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Delhi Store</span>
+            </div>
+            <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Trusted Delhi Shop</h3>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Wholesale &amp; retail store in Dwarka Sec-1</p>
+          </div>
+
+          <div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-gutter-md flex flex-col gap-gutter-sm shadow-sm">
+            <div class="flex items-center justify-between gap-gutter-xs">
+              <span class="w-10 h-10 rounded-full bg-live-red-soft text-on-live-red-soft inline-flex items-center justify-center">
+                <span class="material-symbols-outlined" aria-hidden="true">inventory_2</span>
+              </span>
+              <span class="px-2 py-0.5 rounded-full bg-surface-container-low font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Live Proof</span>
+            </div>
+            <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Daily Dispatch Proof</h3>
+            <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Real packing &amp; tracking updates shared daily</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 7: Visit Our Delhi Store Card -->
+      <section id="contact" class="px-page-margin">
+        <div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md shadow-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="font-label text-label-sm text-brand-amber-dark uppercase tracking-wider" data-design-text-token="label-sm">VISIT OUR DELHI STORE</span>
+            <span class="inline-flex items-center gap-1.5 px-gutter-sm py-0.5 rounded-full bg-whatsapp-green-soft text-on-whatsapp-green-soft font-label text-label-sm" data-design-text-token="label-sm">
+              <span class="w-2 h-2 rounded-full bg-whatsapp-green-deep"></span>
+              Open 9 AM – 10 PM
+            </span>
+          </div>
+
+          <div class="flex items-start gap-gutter-md">
+            <span class="w-12 h-12 rounded-xl bg-brand-amber-soft text-on-brand-amber-soft inline-flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined" aria-hidden="true">storefront</span>
+            </span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Dwarka Sector 1 Showroom</h2>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                RZD-79, Mahaveer Vihar, Dwarka Sector 1, New Delhi - 110045
+              </p>
+              <p class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">
+                Wholesale &amp; Retail • Walk-in &amp; Video Call Shopping
+              </p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs">
+            <a href="tel:+919649055361" class="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md rounded-lg bg-primary text-on-primary font-label text-label-md" data-design-text-token="label-md">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">call</span>
+              <span>Call 9649055361</span>
+            </a>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=RZD-79+Mahaveer+Vihar+Dwarka+Sector+1+New+Delhi+110045" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-xs min-h-[44px] px-gutter-md rounded-lg bg-surface-container-low text-on-surface border border-outline-variant font-label text-label-md" data-design-text-token="label-md">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">directions</span>
+              <span>Get Directions</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- STEP 7: Footer -->
+    <footer class="bg-primary text-on-primary px-page-margin py-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex items-center gap-gutter-sm pb-gutter-md border-b border-outline/40">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCgE50Woy4lAe6tNlLyW6BytUCnf2z5yeXqxo0BlL3_-RtRE9ZPxFsFkkGRCJIcobl0DcIu4sU4T27iievy8ye7AxCkqFDiCb4spGcyvnvay3xzJpwfcOCU1jBh9N3rKYvhIMqfAWwf7Rl4NtmT6RW7v6hlXRs1jlMmE5DPyb6a27hb9eb-sZTlYQOJE-8_PxFfJ7bFyZGdzC6kfQcnYEMXc5siqOA95ErFp8kLYA" alt="Lord Shiv Collection logo" class="w-11 h-11 rounded-full object-cover border border-outline/50" data-stitch-original-src="1747ebed9a3a6b37===../../images/logo.jpg">
+        <div>
+          <p class="font-headline text-title-lg text-on-primary" data-design-text-token="title-lg">Lord Shiv Collection</p>
+          <p class="font-body text-body-md text-surface-container text-balance" data-design-text-token="body-md">Sabse Saste Fashion Deals — Men, Women &amp; Kids</p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-sm">
+          <p class="font-label text-label-md text-brand-amber-soft uppercase tracking-wider" data-design-text-token="label-md">Shop Categories</p>
+          <a href="../shop-mobile/ShopMobile.html" class="font-body text-body-md text-surface-container hover:text-on-primary" data-design-text-token="body-md">Women Suits &amp; Kurtis</a>
+          <a href="../shop-mobile/ShopMobile.html" class="font-body text-body-md text-surface-container hover:text-on-primary" data-design-text-token="body-md">Men T-Shirts &amp; Coats</a>
+          <a href="../shop-mobile/ShopMobile.html" class="font-body text-body-md text-surface-container hover:text-on-primary" data-design-text-token="body-md">Kids Party &amp; Winter</a>
+          <a href="#budget-deals" class="font-body text-body-md text-surface-container hover:text-on-primary" data-design-text-token="body-md">Under ₹999 Deals</a>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <p class="font-label text-label-md text-brand-amber-soft uppercase tracking-wider" data-design-text-token="label-md">Policies &amp; Help</p>
+          <button type="button" data-policy-open="shipping" class="text-left font-body text-body-md text-surface-container hover:text-on-primary" data-design-text-token="body-md">Free Shipping Policy</button>
+          <button type="button" data-policy-open="exchange" class="text-left font-body text-body-md text-surface-container hover:text-on-primary" data-design-text-token="body-md">7-Day Exchange Policy</button>
+          <button type="button" data-policy-open="privacy" class="text-left font-body text-body-md text-surface-container hover:text-on-primary" data-design-text-token="body-md">Privacy Policy</button>
+          <a href="../contact-mobile/ContactMobile.html" class="font-body text-body-md text-surface-container hover:text-on-primary" data-design-text-token="body-md">Contact &amp; Store Map</a>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-gutter-md pt-gutter-md border-t border-outline/40">
+        <div class="flex items-center gap-gutter-sm flex-wrap">
+          <a href="https://www.youtube.com/@lordshivcollection515" target="_blank" rel="noopener noreferrer" class="px-gutter-md py-1.5 rounded-full bg-live-red text-on-live-red font-label text-label-sm" data-design-text-token="label-sm">YouTube Live</a>
+          <a href="https://www.instagram.com/lord_shiv_collection_/" target="_blank" rel="noopener noreferrer" class="px-gutter-md py-1.5 rounded-full bg-primary-hover border border-outline/50 text-on-primary font-label text-label-sm" data-design-text-token="label-sm">Instagram</a>
+          <a href="https://www.facebook.com/share/1cokv819Zb/" target="_blank" rel="noopener noreferrer" class="px-gutter-md py-1.5 rounded-full bg-primary-hover border border-outline/50 text-on-primary font-label text-label-sm" data-design-text-token="label-sm">Facebook</a>
+        </div>
+        <p class="font-label text-label-sm text-surface-container" data-design-text-token="label-sm">© Lord Shiv Collection • Dwarka Sector 1, New Delhi</p>
+      </div>
+    </footer>
+
+    <!-- Slide-Over Cart Drawer (Step 10) -->
+    <div id="cart-drawer-backdrop" class="fixed inset-0 z-50 bg-primary/50 flex justify-end" hidden>
+      <aside role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title" class="w-full max-w-[360px] min-h-screen bg-surface-container-lowest border-l border-outline-variant flex flex-col justify-between">
+        <div>
+          <div class="p-gutter-lg border-b border-outline-variant flex items-center justify-between">
+            <h2 id="cart-drawer-title" class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Your Shopping Bag</h2>
+            <button id="cart-drawer-close" type="button" aria-label="Close shopping bag" class="inline-flex items-center justify-center w-[44px] h-[44px] rounded-full bg-surface-container-low text-on-surface">
+              <span class="material-symbols-outlined" aria-hidden="true">close</span>
+            </button>
+          </div>
+          <div class="bg-whatsapp-green-soft text-on-whatsapp-green-soft px-gutter-lg py-gutter-xs text-center">
+            <p class="font-label text-label-sm" data-design-text-token="label-sm">🎉 You qualify for FREE All-India Delivery!</p>
+          </div>
+        </div>
+
+        <div class="flex-1 p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex gap-gutter-md p-gutter-md rounded-lg border border-outline-variant bg-surface">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC5vSdVLzQsfyNQgylWc0Esu2hhwP2kYZK8TRdN4UIJo-KdmsfW919bGLYhlhHNiEmxIjK-UPJ-2TuA3GWL3pB7jggw_Z51eu8H2zwD4B_5c3XQmUIGaLCMgRF-7jMU3bxOELWGMN47HRbfVeXkf3fxtVzRySyYBi_fjsJzltE5y084pc5jbkypCo4qQsGO1pA8mk5IXNXFN6U4g5l3duMJSwGl5SAwDmI_OYxakhJpomfNq_Hqzpa_AkRE0w" alt="Mustard Embroidered Suit Set" class="w-16 h-20 rounded object-cover shrink-0" data-stitch-original-src="6d682e9340677e2d===../../images/prod_suit_mustard.jpg">
+            <div class="flex-1 flex flex-col justify-between min-w-0">
+              <div>
+                <p class="font-headline text-title-md text-on-surface truncate" data-design-text-token="title-md">Mustard Embroidered Suit Set</p>
+                <p class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Size: L • ₹649</p>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <button type="button" data-qty-minus="649" aria-label="Decrease quantity" class="w-[44px] h-[44px] rounded-lg border border-outline-variant bg-surface-container-lowest font-label text-label-lg text-on-surface">-</button>
+                <span class="qty-val font-label text-label-md text-on-surface tabular-nums" data-design-text-token="label-md">1</span>
+                <button type="button" data-qty-plus="649" aria-label="Increase quantity" class="w-[44px] h-[44px] rounded-lg border border-outline-variant bg-surface-container-lowest font-label text-label-lg text-on-surface">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex gap-gutter-md p-gutter-md rounded-lg border border-outline-variant bg-surface">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBzbBGCeSaPgA6ND75eYrJcWXJxTVuH9mADrNXD4JU73KB4kU0II8atRyx9svIPzNKHhjMCIot5k807vONvexlRGG2XE4rSB8mcDKWVLQFXbMkIo3DmsLLS0PZbCuEXNH67rY3dK81eBJere6izxnR95Fd8MaSp_bTfHHgLQdDqFnhxgvvhxT0d_qxsCbEJyqJ_t-FHj80wnFLyQ-ucxfNqb5mr9RkiZpGKHj11eJZ3QVU_TUyg9yEvvxzT" alt="Men&#39;s Everyday Cotton T-Shirt" class="w-16 h-20 rounded object-cover shrink-0" data-stitch-original-src="f7f90f28de7137eb===../../images/prod_mens_tshirt.jpg">
+            <div class="flex-1 flex flex-col justify-between min-w-0">
+              <div>
+                <p class="font-headline text-title-md text-on-surface truncate" data-design-text-token="title-md">Men&#39;s Everyday Cotton T-Shirt</p>
+                <p class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Size: XL • ₹99</p>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <button type="button" data-qty-minus="99" aria-label="Decrease quantity" class="w-[44px] h-[44px] rounded-lg border border-outline-variant bg-surface-container-lowest font-label text-label-lg text-on-surface">-</button>
+                <span class="qty-val font-label text-label-md text-on-surface tabular-nums" data-design-text-token="label-md">1</span>
+                <button type="button" data-qty-plus="99" aria-label="Increase quantity" class="w-[44px] h-[44px] rounded-lg border border-outline-variant bg-surface-container-lowest font-label text-label-lg text-on-surface">+</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="p-gutter-lg border-t border-outline-variant flex flex-col gap-gutter-sm bg-surface-container-lowest">
+          <div class="flex items-center justify-between">
+            <span class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Shipping (All India)</span>
+            <span class="font-label text-label-md text-whatsapp-green-deep" data-design-text-token="label-md">FREE</span>
+          </div>
+          <div class="flex items-center justify-between pb-gutter-xs">
+            <span class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Subtotal</span>
+            <span id="cart-subtotal" class="font-headline text-title-lg text-on-surface tabular-nums" data-design-text-token="title-lg">₹748</span>
+          </div>
+          <a href="../checkout-mobile/CheckoutMobile.html" class="inline-flex items-center justify-center min-h-[48px] px-gutter-lg rounded-lg bg-primary text-on-primary font-label text-label-lg" data-design-text-token="label-lg">
+            Proceed to Checkout →
+          </a>
+          <a href="https://wa.me/919649055361?text=Hi%20Lord%20Shiv%20Collection!%20I%20want%20to%20order%20my%20bag%20(2%20items%2C%20%E2%82%B9748)." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center min-h-[44px] px-gutter-lg rounded-lg bg-whatsapp-green text-on-whatsapp-green font-label text-label-md" data-design-text-token="label-md">
+            Order Full Bag on WhatsApp
+          </a>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Policy Modal (Step 11) -->
+    <div id="policy-modal-backdrop" class="fixed inset-0 z-50 bg-primary/70 p-gutter-lg flex items-center justify-center" hidden>
+      <div role="dialog" aria-modal="true" aria-labelledby="policy-modal-title" class="w-full max-w-[360px] bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant flex flex-col">
+        <div class="flex items-center justify-between px-gutter-lg py-gutter-md border-b border-outline-variant">
+          <h3 id="policy-modal-title" class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Store Policies</h3>
+          <button id="policy-modal-close" type="button" aria-label="Close policy modal" class="inline-flex items-center justify-center w-[44px] h-[44px] rounded-full bg-surface-container-low text-on-surface">
+            <span class="material-symbols-outlined" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <div class="grid grid-cols-3 border-b border-outline-variant" role="tablist">
+          <button type="button" data-policy-tab="shipping" class="policy-tab min-h-[44px] px-gutter-xs font-label text-label-sm bg-primary text-on-primary" data-design-text-token="label-sm">Free Shipping</button>
+          <button type="button" data-policy-tab="exchange" class="policy-tab min-h-[44px] px-gutter-xs font-label text-label-sm bg-surface-container-lowest text-on-surface-variant" data-design-text-token="label-sm">7-Day Exchange</button>
+          <button type="button" data-policy-tab="privacy" class="policy-tab min-h-[44px] px-gutter-xs font-label text-label-sm bg-surface-container-lowest text-on-surface-variant" data-design-text-token="label-sm">Privacy</button>
+        </div>
+        <div class="p-gutter-lg flex flex-col gap-gutter-sm">
+          <p id="policy-panel-shipping" class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+            Free All-India delivery on every order with zero hidden shipping charges. Parcels are dispatched within 24 hours from our Dwarka Sector 1, New Delhi store and arrive in 3–5 days.
+          </p>
+          <p id="policy-panel-exchange" class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md" hidden>
+            Easy 7-day size or defect exchange. Keep the original tags intact and message us on WhatsApp (9649055361) with your Order ID and unboxing video for instant support.
+          </p>
+          <p id="policy-panel-privacy" class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md" hidden>
+            Your name, phone number, and delivery address are used solely to dispatch your parcel and share WhatsApp tracking updates. No login or account is required.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Video Lightbox Modal (Step 6) -->
+    <div id="video-modal-backdrop" class="fixed inset-0 z-50 bg-primary/70 p-gutter-lg flex items-center justify-center" hidden>
+      <div role="dialog" aria-modal="true" aria-labelledby="video-modal-title" class="w-full max-w-[360px] bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant flex flex-col">
+        <div class="flex items-center justify-between px-gutter-lg py-gutter-md border-b border-outline-variant">
+          <span id="video-modal-platform" class="font-label text-label-md text-live-red" data-design-text-token="label-md">YouTube Live</span>
+          <button id="video-modal-close" type="button" aria-label="Close video preview" class="inline-flex items-center justify-center w-[44px] h-[44px] rounded-full bg-surface-container-low text-on-surface">
+            <span class="material-symbols-outlined" aria-hidden="true">close</span>
+          </button>
+        </div>
+        <div class="relative aspect-[4/3] bg-primary">
+          <img id="video-modal-img" src="https://lh3.googleusercontent.com/aida/ALJJyrC5vSdVLzQsfyNQgylWc0Esu2hhwP2kYZK8TRdN4UIJo-KdmsfW919bGLYhlhHNiEmxIjK-UPJ-2TuA3GWL3pB7jggw_Z51eu8H2zwD4B_5c3XQmUIGaLCMgRF-7jMU3bxOELWGMN47HRbfVeXkf3fxtVzRySyYBi_fjsJzltE5y084pc5jbkypCo4qQsGO1pA8mk5IXNXFN6U4g5l3duMJSwGl5SAwDmI_OYxakhJpomfNq_Hqzpa_AkRE0w" alt="Featured outfit preview" class="w-full h-full object-cover" data-stitch-original-src="6d682e9340677e2d===../../images/prod_suit_mustard.jpg">
+          <span id="video-modal-offer" class="absolute bottom-3 left-3 px-gutter-md py-gutter-xs rounded-full bg-brand-amber-soft text-on-brand-amber-soft font-label text-label-sm" data-design-text-token="label-sm">SUITS FROM ₹499</span>
+        </div>
+        <div class="p-gutter-lg flex flex-col gap-gutter-md">
+          <h3 id="video-modal-title" class="font-headline text-title-lg text-on-surface" data-design-text-token="title-lg">Today&#39;s Trending Live Sale</h3>
+          <div class="flex flex-col gap-gutter-sm">
+            <a id="video-modal-wa" href="https://wa.me/919649055361?text=Hi%2C%20I%20want%20to%20order%20this%20outfit!" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm min-h-[48px] px-gutter-lg rounded bg-whatsapp-green text-on-whatsapp-green font-label text-label-lg" data-design-text-token="label-lg">
+              Order This Outfit on WhatsApp
+            </a>
+            <a href="#trending" id="video-modal-shop" class="inline-flex items-center justify-center min-h-[44px] px-gutter-lg rounded bg-surface-container-low text-on-surface font-label text-label-lg" data-design-text-token="label-lg">
+              View in Shop
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide-Out Mobile Menu Drawer -->
+    <div id="mobile-drawer-backdrop" class="fixed inset-0 z-50 bg-primary/50 backdrop-blur-[2px] flex" hidden>
+      <nav aria-label="Mobile navigation" class="w-[86%] max-w-[320px] min-h-screen bg-surface-container-lowest border-r border-outline-variant shadow-2xl flex flex-col justify-between overflow-y-auto">
+        <div>
+          <!-- Branded Dark Store Header -->
+          <div class="bg-primary text-on-primary p-gutter-lg flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm min-w-0">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCgE50Woy4lAe6tNlLyW6BytUCnf2z5yeXqxo0BlL3_-RtRE9ZPxFsFkkGRCJIcobl0DcIu4sU4T27iievy8ye7AxCkqFDiCb4spGcyvnvay3xzJpwfcOCU1jBh9N3rKYvhIMqfAWwf7Rl4NtmT6RW7v6hlXRs1jlMmE5DPyb6a27hb9eb-sZTlYQOJE-8_PxFfJ7bFyZGdzC6kfQcnYEMXc5siqOA95ErFp8kLYA" alt="Lord Shiv Collection" class="w-10 h-10 rounded-full object-cover ring-2 ring-brand-amber shrink-0" data-stitch-original-src="1747ebed9a3a6b37===../../images/logo.jpg">
+                <div class="min-w-0">
+                  <span class="font-headline text-title-lg text-on-primary block leading-tight truncate" data-design-text-token="title-lg">Lord Shiv Collection</span>
+                  <span class="font-label text-label-sm text-surface-container block leading-tight" data-design-text-token="label-sm">Dwarka Sec-1 • Wholesale &amp; Retail</span>
+                </div>
+              </div>
+              <button id="mobile-menu-close" type="button" aria-label="Close navigation menu" class="inline-flex items-center justify-center w-[40px] h-[40px] rounded-full bg-primary-hover text-on-primary shrink-0">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+              </button>
+            </div>
+            <div class="flex items-center gap-gutter-xs flex-wrap">
+              <span class="px-2 py-0.5 rounded-full bg-whatsapp-green-soft text-on-whatsapp-green-soft font-label text-label-sm" data-design-text-token="label-sm">● Open 9 AM–10 PM</span>
+              <span class="px-2 py-0.5 rounded-full bg-brand-amber-soft text-on-brand-amber-soft font-label text-label-sm" data-design-text-token="label-sm">Free COD</span>
+            </div>
+          </div>
+
+          <!-- Categorized Navigation -->
+          <div class="p-gutter-md flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-1">
+              <span class="px-gutter-sm pb-1 font-label text-label-sm text-brand-amber-dark uppercase tracking-wider" data-design-text-token="label-sm">Shop by Category</span>
+              <a href="#home" class="flex items-center justify-between min-h-[44px] px-gutter-sm rounded-xl bg-primary text-on-primary font-label text-label-md shadow-sm" data-design-text-token="label-md">
+                <span class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">home</span>
+                  <span>Home</span>
+                </span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span>
+              </a>
+              <a href="../shop-mobile/ShopMobile.html" class="flex items-center justify-between min-h-[44px] px-gutter-sm rounded-xl text-on-surface hover:bg-surface-container-low font-label text-label-md" data-design-text-token="label-md">
+                <span class="flex items-center gap-gutter-sm">
+                  <span class="w-8 h-8 rounded-lg bg-brand-amber-soft text-on-brand-amber-soft inline-flex items-center justify-center"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">woman</span></span>
+                  <span>Women Suits &amp; Kurtis</span>
+                </span>
+                <span class="font-label text-label-sm text-brand-amber-dark tabular-nums" data-design-text-token="label-sm">₹349+</span>
+              </a>
+              <a href="../shop-mobile/ShopMobile.html" class="flex items-center justify-between min-h-[44px] px-gutter-sm rounded-xl text-on-surface hover:bg-surface-container-low font-label text-label-md" data-design-text-token="label-md">
+                <span class="flex items-center gap-gutter-sm">
+                  <span class="w-8 h-8 rounded-lg bg-surface-container-low text-on-surface inline-flex items-center justify-center"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">man</span></span>
+                  <span>Men T-Shirts &amp; Coats</span>
+                </span>
+                <span class="font-label text-label-sm text-brand-amber-dark tabular-nums" data-design-text-token="label-sm">₹99+</span>
+              </a>
+              <a href="../shop-mobile/ShopMobile.html" class="flex items-center justify-between min-h-[44px] px-gutter-sm rounded-xl text-on-surface hover:bg-surface-container-low font-label text-label-md" data-design-text-token="label-md">
+                <span class="flex items-center gap-gutter-sm">
+                  <span class="w-8 h-8 rounded-lg bg-surface-container-low text-on-surface inline-flex items-center justify-center"><span class="material-symbols-outlined text-[18px]" aria-hidden="true">child_care</span></span>
+                  <span>Kids Party Wear</span>
+                </span>
+                <span class="font-label text-label-sm text-brand-amber-dark tabular-nums" data-design-text-token="label-sm">₹699+</span>
+              </a>
+            </div>
+
+            <div class="flex flex-col gap-1 pt-gutter-sm border-t border-outline-variant">
+              <span class="px-gutter-sm pb-1 font-label text-label-sm text-on-surface-variant uppercase tracking-wider" data-design-text-token="label-sm">Live &amp; Showroom</span>
+              <a href="#live-sale" class="flex items-center justify-between min-h-[48px] px-gutter-sm rounded-xl bg-live-red-soft text-on-live-red-soft font-label text-label-md" data-design-text-token="label-md">
+                <span class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">live_tv</span>
+                  <span>Daily Live Sale</span>
+                </span>
+                <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">10:30 AM</span>
+              </a>
+              <a href="../contact-mobile/ContactMobile.html" class="flex items-center justify-between min-h-[44px] px-gutter-sm rounded-xl text-on-surface hover:bg-surface-container-low font-label text-label-md" data-design-text-token="label-md">
+                <span class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[20px] text-on-surface-variant" aria-hidden="true">location_on</span>
+                  <span>Contact &amp; Showroom</span>
+                </span>
+                <span class="material-symbols-outlined text-[18px] text-on-surface-variant" aria-hidden="true">chevron_right</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Drawer Footer CTA -->
+        <div class="p-gutter-lg bg-surface-container-low border-t border-outline-variant flex flex-col gap-gutter-sm">
+          <p class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">
+            RZD-79, Mahaveer Vihar, Dwarka Sec-1, Delhi
+          </p>
+          <a href="https://wa.me/919649055361?text=Hi%20Lord%20Shiv%20Collection%2C%20I%20want%20to%20order!" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm min-h-[44px] px-gutter-lg rounded-xl bg-whatsapp-green text-on-whatsapp-green font-label text-label-md shadow-sm" data-design-text-token="label-md">
+            <span>Order on WhatsApp</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+
+    <!-- Sticky Mobile Bottom Navigation Bar (5 Exact Slots, 64px) -->
+    <nav aria-label="Bottom navigation" class="fixed bottom-0 inset-x-0 z-40 bg-surface-container-lowest border-t border-outline-variant shadow-[0_-4px_20px_rgba(15,23,42,0.08)]">
+      <div class="grid grid-cols-5 items-center min-h-[64px] px-gutter-xs">
+        <!-- Slot 1: Home (Active) -->
+        <a href="#home" class="relative flex flex-col items-center justify-center min-h-[48px] gap-0.5 text-primary">
+          <span class="w-6 h-0.5 rounded-full bg-primary mb-0.5" aria-hidden="true"></span>
+          <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Home</span>
+        </a>
+
+        <!-- Slot 2: Shop -->
+        <a href="../shop-mobile/ShopMobile.html" class="flex flex-col items-center justify-center min-h-[48px] gap-0.5 text-on-surface-variant hover:text-on-surface">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">storefront</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Shop</span>
+        </a>
+
+        <!-- Slot 3: CENTER Elevated WhatsApp Quick Order -->
+        <div class="flex flex-col items-center justify-center pb-1">
+          <a href="https://wa.me/919649055361?text=Hi%20Lord%20Shiv%20Collection%2C%20I%20want%20to%20order!" target="_blank" rel="noopener noreferrer" aria-label="Order on WhatsApp" class="relative -mt-5 inline-flex items-center justify-center w-[56px] h-[56px] rounded-full bg-whatsapp-green text-on-primary shadow-lg ring-4 ring-surface-container-lowest">
+            <span class="wa-pulse-ring absolute inset-0 rounded-full bg-whatsapp-green" aria-hidden="true"></span>
+            <svg class="relative w-7 h-7 fill-on-primary" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.188.109-1.922-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.344-5.109-4.484-5.266-4.688-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.625-.391.828-.391.203 0 .406 0 .594.016.188.016.438-.078.688.531.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.516-.156.172-.328.391-.469.531-.156.156-.313.328-.141.641.172.313.781 1.297 1.672 2.094 1.156 1.031 2.125 1.344 2.438 1.5.313.156.484.125.672-.078.188-.203.781-.906.984-1.219.203-.313.422-.266.703-.156.281.109 1.797.844 2.109 1s.516.234.594.359c.078.125.078.734-.172 1.438z"></path>
+            </svg>
+          </a>
+          <span class="font-label text-label-sm text-whatsapp-green-deep leading-none mt-0.5" data-design-text-token="label-sm">Order</span>
+        </div>
+
+        <!-- Slot 4: Live -->
+        <a href="#live-sale" class="relative flex flex-col items-center justify-center min-h-[48px] gap-0.5 text-on-surface-variant hover:text-live-red">
+          <div class="relative inline-flex">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">live_tv</span>
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" aria-hidden="true" class="absolute -top-0.5 -right-1 w-2 h-2 rounded-full bg-live-red"></span>
+          </div>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Live</span>
+        </a>
+
+        <!-- Slot 5: Bag -->
+        <button type="button" aria-label="Open shopping bag, 2 items" class="relative flex flex-col items-center justify-center min-h-[48px] gap-0.5 text-on-surface-variant hover:text-on-surface">
+          <div class="relative inline-flex">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">shopping_bag</span>
+            <span aria-hidden="true" class="absolute -top-1 -right-2 inline-flex items-center justify-center min-w-5 h-5 px-1 rounded-full bg-brand-amber-dark text-on-brand-amber-dark tabular-nums">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">2</span>
+            </span>
+          </div>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Bag</span>
+        </button>
+      </div>
+    </nav>
+  </div>
+
+  <script>
+    (function () {
+      var searchBtn = document.getElementById('mobile-search-toggle');
+      var searchPanel = document.getElementById('mobile-search-panel');
+      var menuOpen = document.getElementById('mobile-menu-open');
+      var menuClose = document.getElementById('mobile-menu-close');
+      var drawerBackdrop = document.getElementById('mobile-drawer-backdrop');
+
+      if (searchBtn && searchPanel) {
+        searchBtn.addEventListener('click', function () {
+          searchPanel.hidden = !searchPanel.hidden;
+        });
+      }
+      if (menuOpen && drawerBackdrop) {
+        menuOpen.addEventListener('click', function () {
+          drawerBackdrop.hidden = false;
+        });
+      }
+      if (menuClose && drawerBackdrop) {
+        menuClose.addEventListener('click', function () {
+          drawerBackdrop.hidden = true;
+        });
+        drawerBackdrop.addEventListener('click', function (e) {
+          if (e.target === drawerBackdrop) drawerBackdrop.hidden = true;
+        });
+      }
+
+      var countdownEl = document.getElementById('live-countdown-mobile');
+      if (countdownEl) {
+        function updateCountdown() {
+          var now = new Date();
+          var slots = [
+            { h: 10, m: 30 },
+            { h: 15, m: 0 },
+            { h: 18, m: 0 }
+          ];
+          var target = null;
+          for (var i = 0; i < slots.length; i++) {
+            var candidate = new Date(now.getFullYear(), now.getMonth(), now.getDate(), slots[i].h, slots[i].m, 0);
+            if (candidate > now) {
+              target = candidate;
+              break;
+            }
+          }
+          if (!target) {
+            target = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, slots[0].h, slots[0].m, 0);
+          }
+          var diff = Math.max(0, Math.floor((target - now) / 1000));
+          var hrs = String(Math.floor(diff / 3600)).padStart(2, '0');
+          var mins = String(Math.floor((diff % 3600) / 60)).padStart(2, '0');
+          var secs = String(diff % 60).padStart(2, '0');
+          countdownEl.textContent = 'NEXT LIVE IN ' + hrs + ':' + mins + ':' + secs;
+        }
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+      }
+
+      var bagCount = 2;
+      var bagButtons = document.querySelectorAll('button[aria-label^="Open shopping bag"]');
+      document.querySelectorAll('[data-add-bag]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          bagCount += 1;
+          bagButtons.forEach(function (bagBtn) {
+            bagBtn.setAttribute('aria-label', 'Open shopping bag, ' + bagCount + ' items');
+            var countSpan = bagBtn.querySelector('.tabular-nums span');
+            if (countSpan) countSpan.textContent = String(bagCount);
+          });
+          var orig = btn.textContent;
+          btn.textContent = 'Added ✓';
+          setTimeout(function () {
+            btn.textContent = orig;
+          }, 1200);
+        });
+      });
+
+      var socialTabs = document.querySelectorAll('[data-social-filter]');
+      var socialCards = document.querySelectorAll('[data-social-card]');
+      socialTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var filter = tab.getAttribute('data-social-filter');
+          socialTabs.forEach(function (t) {
+            var active = t === tab;
+            t.classList.toggle('bg-primary', active);
+            t.classList.toggle('text-on-primary', active);
+            t.classList.toggle('bg-surface-container-low', !active);
+            t.classList.toggle('text-on-surface-variant', !active);
+            t.classList.toggle('border', !active);
+            t.classList.toggle('border-outline-variant', !active);
+          });
+          socialCards.forEach(function (card) {
+            var platform = card.getAttribute('data-platform');
+            card.hidden = !(filter === 'all' || platform === filter);
+          });
+        });
+      });
+
+      var modalBackdrop = document.getElementById('video-modal-backdrop');
+      var modalClose = document.getElementById('video-modal-close');
+      var modalShop = document.getElementById('video-modal-shop');
+      var modalPlatform = document.getElementById('video-modal-platform');
+      var modalImg = document.getElementById('video-modal-img');
+      var modalOffer = document.getElementById('video-modal-offer');
+      var modalTitle = document.getElementById('video-modal-title');
+      var modalWa = document.getElementById('video-modal-wa');
+
+      if (modalBackdrop) {
+        socialCards.forEach(function (card) {
+          card.addEventListener('click', function () {
+            var title = card.getAttribute('data-title') || '';
+            var offer = card.getAttribute('data-offer') || '';
+            var img = card.getAttribute('data-img') || '';
+            var platformLabel = card.getAttribute('data-platform-label') || 'Video Preview';
+            if (modalPlatform) modalPlatform.textContent = platformLabel;
+            if (modalTitle) modalTitle.textContent = title;
+            if (modalOffer) modalOffer.textContent = offer;
+            if (modalImg && img) {
+              modalImg.setAttribute('src', img);
+              modalImg.setAttribute('alt', title);
+            }
+            if (modalWa) {
+              modalWa.setAttribute(
+                'href',
+                'https://wa.me/919649055361?text=' + encodeURIComponent('Hi Lord Shiv Collection, I want to order: ' + title + ' (' + offer + ')')
+              );
+            }
+            modalBackdrop.hidden = false;
+          });
+        });
+
+        if (modalClose) {
+          modalClose.addEventListener('click', function () {
+            modalBackdrop.hidden = true;
+          });
+        }
+        if (modalShop) {
+          modalShop.addEventListener('click', function () {
+            modalBackdrop.hidden = true;
+          });
+        }
+        modalBackdrop.addEventListener('click', function (e) {
+          if (e.target === modalBackdrop) modalBackdrop.hidden = true;
+        });
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && !modalBackdrop.hidden) modalBackdrop.hidden = true;
+        });
+      }
+
+      var cartBackdrop = document.getElementById('cart-drawer-backdrop');
+      var cartClose = document.getElementById('cart-drawer-close');
+      var cartSubtotal = document.getElementById('cart-subtotal');
+      if (cartBackdrop) {
+        bagButtons.forEach(function (bagBtn) {
+          bagBtn.addEventListener('click', function () {
+            cartBackdrop.hidden = false;
+          });
+        });
+        if (cartClose) {
+          cartClose.addEventListener('click', function () {
+            cartBackdrop.hidden = true;
+          });
+        }
+        cartBackdrop.addEventListener('click', function (e) {
+          if (e.target === cartBackdrop) cartBackdrop.hidden = true;
+        });
+
+        function updateSubtotal() {
+          var total = 0;
+          var items = 0;
+          cartBackdrop.querySelectorAll('[data-qty-plus]').forEach(function (plusBtn) {
+            var price = parseInt(plusBtn.getAttribute('data-qty-plus'), 10) || 0;
+            var qtyEl = plusBtn.parentElement.querySelector('.qty-val');
+            var qty = parseInt(qtyEl ? qtyEl.textContent : '1', 10) || 0;
+            total += price * qty;
+            items += qty;
+          });
+          if (cartSubtotal) cartSubtotal.textContent = '₹' + total.toLocaleString('en-IN');
+          bagCount = items;
+          bagButtons.forEach(function (bagBtn) {
+            bagBtn.setAttribute('aria-label', 'Open shopping bag, ' + bagCount + ' items');
+            var countSpan = bagBtn.querySelector('.tabular-nums span');
+            if (countSpan) countSpan.textContent = String(bagCount);
+          });
+        }
+
+        cartBackdrop.querySelectorAll('[data-qty-plus]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var qtyEl = btn.parentElement.querySelector('.qty-val');
+            if (qtyEl) qtyEl.textContent = String((parseInt(qtyEl.textContent, 10) || 1) + 1);
+            updateSubtotal();
+          });
+        });
+        cartBackdrop.querySelectorAll('[data-qty-minus]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var qtyEl = btn.parentElement.querySelector('.qty-val');
+            var cur = parseInt(qtyEl ? qtyEl.textContent : '1', 10) || 1;
+            if (qtyEl && cur > 1) {
+              qtyEl.textContent = String(cur - 1);
+              updateSubtotal();
+            }
+          });
+        });
+      }
+
+      var policyBackdrop = document.getElementById('policy-modal-backdrop');
+      var policyClose = document.getElementById('policy-modal-close');
+      function switchPolicyTab(key) {
+        document.querySelectorAll('[data-policy-tab]').forEach(function (t) {
+          var active = t.getAttribute('data-policy-tab') === key;
+          t.classList.toggle('bg-primary', active);
+          t.classList.toggle('text-on-primary', active);
+          t.classList.toggle('bg-surface-container-lowest', !active);
+          t.classList.toggle('text-on-surface-variant', !active);
+        });
+        ['shipping', 'exchange', 'privacy'].forEach(function (id) {
+          var p = document.getElementById('policy-panel-' + id);
+          if (p) p.hidden = id !== key;
+        });
+      }
+      if (policyBackdrop) {
+        document.querySelectorAll('[data-policy-open]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            switchPolicyTab(btn.getAttribute('data-policy-open') || 'shipping');
+            policyBackdrop.hidden = false;
+          });
+        });
+        document.querySelectorAll('[data-policy-tab]').forEach(function (tab) {
+          tab.addEventListener('click', function () {
+            switchPolicyTab(tab.getAttribute('data-policy-tab') || 'shipping');
+          });
+        });
+        if (policyClose) {
+          policyClose.addEventListener('click', function () {
+            policyBackdrop.hidden = true;
+          });
+        }
+        policyBackdrop.addEventListener('click', function (e) {
+          if (e.target === policyBackdrop) policyBackdrop.hidden = true;
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
